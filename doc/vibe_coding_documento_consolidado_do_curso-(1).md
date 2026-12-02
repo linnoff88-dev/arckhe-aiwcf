@@ -166,7 +166,7 @@
 [6:08] These instructions control the interface and the micro interaction behavior.
 [6:12] Then we define the background. We describe a slow moving abstract 3D mesh or
 [6:17] fluid light ribbons on a dark void based color with very subtle motion.
-[6:21] This creates a cARCKHêtic Apple style atmosphere. We also include extra elements
+[6:21] This creates a cARCKHÉtic Apple style atmosphere. We also include extra elements
 [6:31] . The hero gets a soft vignette around the edges and a very large headline,
 [6:31] These small details elevate the overall design. Finally, we add style
 [6:31] somewhere between 60 and 80 pixels.
@@ -175,7 +175,7 @@
 [6:43] By referencing real visuals, the AI knows the exact feeling we're aiming for.
 [6:53] So when you combine all of this together, the content, the layout, the visuals,
 [6:54] the motion, and the references, the AI is able to generate a hero section that
-[6:57] looks professional, cARCKHêtic, and consistent with the brand.
+[6:57] looks professional, cARCKHÉtic, and consistent with the brand.
 [7:00] And the big idea is this. When you describe every section using the same method
 [7:05] , you get pixel perfect layouts, a consistent visual language, accurate content,
 [7:11] and a unified brand identity from top to bottom.
