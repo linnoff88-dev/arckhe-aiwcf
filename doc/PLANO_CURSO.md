@@ -54,7 +54,7 @@
 | 2.2 | CSS Animations Nativo | @keyframes, Transition, Transform, Animation Properties, Exemplos, Boas Praticas |
 | 2.3 | Scroll-Based Motion | Scroll Events, Intersection Observer, Scroll-driven CSS, Parallax, Reveal, Performance |
 | 2.4 | Microinteracoes | Feedback Visual, Estados, Hover Effects, Click Response, Loading, Transicoes |
-| 2.5 | Transicoes CARCKHÉtograficas | Page Transitions, Hero Animations, Sequencias, Narrativa, Impacto, Sutileza |
+| 2.5 | Transicoes Cinematograficas | Page Transitions, Hero Animations, Sequencias, Narrativa, Impacto, Sutileza |
 | 2.6 | GSAP & Bibliotecas Pro | Setup, Timeline, ScrollTrigger, Stagger, Plugins, Casos de Uso |
 | 2.7 | AI Video Integration | Veo, Runway, Flow, Integracao, Formato, Otimizacao |
 | 2.8 | Otimizacao de Performance | FPS, Layout Thrashing, GPU, Lazy Loading, Debugging, Metricas |

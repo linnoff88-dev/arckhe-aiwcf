@@ -70,7 +70,7 @@ Além da estrutura, o framework trabalha com **eixos de variação**, permitindo
 - Microinterações sutis
 - Parallax leve
 - Scrollytelling
-- Motion cARCKHÉtográfico
+- Motion cinematográfico
 
 ### 5.3 Densidade de Conteúdo
 - Ultra minimal

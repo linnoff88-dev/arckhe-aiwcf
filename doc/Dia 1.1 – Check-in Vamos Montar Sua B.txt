@@ -3,7 +3,7 @@ Dia 1 – Check-in: Vamos Montar Sua Base! 🎯
 Bem-vindos ao Dia 1 do nosso Sprint de 7 Dias!
 Hoje é totalmente focado em preparar sua base para que você esteja pronto para construir. Este é o dia mais importante, pois define o tom de toda a semana.
 
-### Sua Missêo do Dia 1:
+### Sua Missão do Dia 1:
 
 1. Assista ao Módulo 1: Site Demo de Uma Página
 
@@ -26,23 +26,23 @@ Responda a este post com:
 • Uma frase descrevendo o site que você pretende construir
 
 
-Na primeira semana do curso, você aprende um novo método de criaçêo de sites chamado vibe coding, em que, em vez de programar, você descreve o clima, o estilo e a intençêo do site, e a IA faz o trabalho técnico. O objetivo do Dia 1 é criar um site profissional de uma página a partir de um único prompt, sem necessidade de experiência técnica.
+Na primeira semana do curso, você aprende um novo método de criação de sites chamado vibe coding, em que, em vez de programar, você descreve o clima, o estilo e a intenção do site, e a IA faz o trabalho técnico. O objetivo do Dia 1 é criar um site profissional de uma página a partir de um único prompt, sem necessidade de experiência técnica.
 
 O foco está em aprender a formular um prompt bem estruturado que descreva layout, espaçamento, hierarquia, tipografia e atmosfera visual. Esse prompt é usado no Firebase Studio, que gera automaticamente a estrutura em HTML e CSS. A partir disso, o site é refinado com ajustes de UX, identidade visual, cores, tipografia, textos e imagens gerados por IA.
 
-O processo segue três passos principais: definir as vibes → escrever um prompt claro → deixar a IA construir e depois refinar e aplicar a marca. Esse é apresentado como o novo paradigma da criaçêo de sites, mais criativo, rápido e acessível.
+O processo segue três passos principais: definir as vibes → escrever um prompt claro → deixar a IA construir e depois refinar e aplicar a marca. Esse é apresentado como o novo paradigma da criação de sites, mais criativo, rápido e acessível.
 
 ========
 
-### 1. Introduçêo ao curso e à nova forma de criar sites
+### 1. Introdução ao curso e à nova forma de criar sites
 
-Apresenta a proposta do curso e a ideia de que estamos entrando em uma nova era da criaçêo web, onde a IA assume o trabalho técnico e o criador foca na visêo criativa.
+Apresenta a proposta do curso e a ideia de que estamos entrando em uma nova era da criação web, onde a IA assume o trabalho técnico e o criador foca na visão criativa.
 
 ---
 
-### 2. Vibe Coding (Programaçêo por “vibes”)
+### 2. Vibe Coding (Programação por “vibes”)
 
-É um método em que você nêo escreve código, mas descreve em linguagem natural o clima do site: estilo, energia, estética, organizaçêo e sensaçêo desejada. A IA interpreta essas descrições e constrói o site.
+É um método em que você não escreve código, mas descreve em linguagem natural o clima do site: estilo, energia, estética, organização e sensação desejada. A IA interpreta essas descrições e constrói o site.
 
 ---
 
@@ -54,11 +54,11 @@ Criar, ainda no primeiro dia, um site profissional de uma página, totalmente fu
 
 ### 4. Mudança de mentalidade: de programar para direcionar
 
-Em vez de construir o site linha por linha, você atua como um diretor criativo, dizendo à IA o que fazer. A IA cuida de HTML, CSS e estrutura técnica, enquanto você define a intençêo do design.
+Em vez de construir o site linha por linha, você atua como um diretor criativo, dizendo à IA o que fazer. A IA cuida de HTML, CSS e estrutura técnica, enquanto você define a intenção do design.
 
 ---
 
-### 5. Descriçêo de design em linguagem natural
+### 5. Descrição de design em linguagem natural
 
 Ensina como explicar para a IA elementos como:
 
@@ -86,12 +86,12 @@ O prompt é inserido no Firebase Studio, que gera automaticamente a estrutura ba
 
 ### 8. Refinamento do layout e da experiência do usuário
 
-Após a geraçêo inicial, o site é ajustado para melhorar:
+Após a geração inicial, o site é ajustado para melhorar:
 
 * Espaçamento
 * Hierarquia visual
 * Clareza das informações
-* Sensaçêo de profissionalismo e intençêo no design
+* Sensação de profissionalismo e intenção no design
 
 ---
 
@@ -105,7 +105,7 @@ Nesta etapa, o site recebe:
 * Hero section
 * Mensagem principal
 
-A IA também auxilia na geraçêo de textos e imagens.
+A IA também auxilia na geração de textos e imagens.
 
 ---
 
@@ -115,12 +115,12 @@ Quanto mais detalhadas forem as instruções (ex.: estilo “neon glassmorphism�
 
 ---
 
-### 11. Processo final da criaçêo web com IA
+### 11. Processo final da criação web com IA
 
 O método completo segue esta sequência:
 Definir as vibes → escrever um prompt claro → deixar a IA construir → refinar → aplicar branding
 
-Esse processo representa a nova geraçêo da criaçêo de sites, mais rápida, acessível e criativa.
+Esse processo representa a nova geração da criação de sites, mais rápida, acessível e criativa.
 
 ======
 
@@ -128,33 +128,33 @@ Esse processo representa a nova geraçêo da criaçêo de sites, mais rápida, a
 
 ### Etapa 1 — Conceito e mentalidade (Vibe Coding)
 
-Nesta fase, o foco é mudar a forma tradicional de criar sites. Em vez de escrever código, você passa a descrever a intençêo do design: clima, estilo, hierarquia, espaçamento e experiência. O objetivo é criar um site profissional de uma página a partir de um único prompt, atuando como diretor criativo enquanto a IA cuida da parte técnica.
+Nesta fase, o foco é mudar a forma tradicional de criar sites. Em vez de escrever código, você passa a descrever a intenção do design: clima, estilo, hierarquia, espaçamento e experiência. O objetivo é criar um site profissional de uma página a partir de um único prompt, atuando como diretor criativo enquanto a IA cuida da parte técnica.
 
 ---
 
-### Etapa 2 — Estruturaçêo do Prompt Único
+### Etapa 2 — Estruturação do Prompt Único
 
 Aqui entra a fórmula do “One Prompt Website”, onde todo o site é definido em um único prompt bem organizado. Essa etapa tem três pilares:
 
 * Estrutura da página (header, hero, sobre, serviços, CTA e footer)
 * Branding e identidade visual (tipografia, cores, materiais, animações e comportamento mobile)
-* Conteúdo detalhado por seçêo (textos exatos, layout dos elementos e estilo visual)
+* Conteúdo detalhado por seção (textos exatos, layout dos elementos e estilo visual)
 
 Quanto mais clara e específica for essa estrutura, mais consistente, premium e intencional será o site gerado pela IA.
 
 ---
 
-### Etapa 3 — Execuçêo, refinamento e publicaçêo no Firebase Studio
+### Etapa 3 — Execução, refinamento e publicação no Firebase Studio
 
-Na última etapa, o prompt é executado no Firebase Studio, que converte as instruções em código real (HTML e CSS). O site já nasce funcional e pode ser facilmente refinado com ajustes visuais, alterações de texto, animações e layout usando prompts, seleçêo direta de elementos ou anotações na página.
+Na última etapa, o prompt é executado no Firebase Studio, que converte as instruções em código real (HTML e CSS). O site já nasce funcional e pode ser facilmente refinado com ajustes visuais, alterações de texto, animações e layout usando prompts, seleção direta de elementos ou anotações na página.
 Além disso, é possível editar o código, integrar com GitHub e publicar o site diretamente ou em outra plataforma.
 
 ---
 
-### Visêo geral
+### Visão geral
 
 O processo completo segue este fluxo:
 definir as vibes → estruturar um prompt claro → gerar, refinar e publicar o site
 
-Esse método permite criar sites modernos, profissionais e prontos para produçêo de forma rápida, criativa e acessível, representando a essência do vibe coding.
+Esse método permite criar sites modernos, profissionais e prontos para produção de forma rápida, criativa e acessível, representando a essência do vibe coding.
 
