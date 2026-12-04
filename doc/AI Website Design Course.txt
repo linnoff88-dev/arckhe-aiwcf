@@ -1,47 +1,47 @@
 AI Website Design Course
 
 1. One-Page Demo Website
-1.1 ê¢â¬â Understanding Vibecoding
-1.2 ê¢â¬â The ê¢â¬ÅOne Prompt Websiteê¢â¬Â Formula
-1.3 ê¢â¬â Building the Site in Firebase Studio
+1.1 — Understanding Vibecoding
+1.2 — The “One Prompt Websiteê¢â¬Â Formula
+1.3 — Building the Site in Firebase Studio
 1.4 - Arquitetura do Site
 1.5 - Diretrizes de Marca
 2. Animation + Micro-Interactions
-2.1 ê¢â¬â Introduction to Motion Design for the Web
-2.2 ê¢â¬â Scroll-Based Motion
-2.3 ê¢â¬â Micro-Interactions
-2.4 ê¢â¬â CARCKHêtic Transitions
-2.5 ê¢â¬â AI Video Integration (Flow / Veo / Runway)
-2.6 ê¢â¬â Optimization for Smooth Playback
-2.7 ê¢â¬â Final Check
+2.1 — Introduction to Motion Design for the Web
+2.2 — Scroll-Based Motion
+2.3 — Micro-Interactions
+2.4 — CARCKHêtic Transitions
+2.5 — AI Video Integration (Flow / Veo / Runway)
+2.6 — Optimization for Smooth Playback
+2.7 — Final Check
 3. Deployment, Domain & Infrastructure
-3.1 ê¢â¬â Choosing Your Hosting Platform
-3.2 ê¢â¬â Setting Up Firebase
-3.3 ê¢â¬â Connecting a Custom Domain
-3.4 ê¢â¬â Infrastructure Foundations
-3.5 ê¢â¬â Adding Contact Forms
-3.6 ê¢â¬â Adding a Simple CMS for Text Updates
+3.1 — Choosing Your Hosting Platform
+3.2 — Setting Up Firebase
+3.3 — Connecting a Custom Domain
+3.4 — Infrastructure Foundations
+3.5 — Adding Contact Forms
+3.6 — Adding a Simple CMS for Text Updates
 4. SEO Foundations for AI-Designed Websites
-4.1 ê¢â¬â SEO Basics for Motion Websites
-4.2 ê¢â¬â On-Page SEO Setup
-4.3 ê¢â¬â Speed Optimization
-4.4 ê¢â¬â Technical SEO
-4.5 ê¢â¬â AI-Optimized Content Writing
-4.6 ê¢â¬â Indexing & Search Console
+4.1 — SEO Basics for Motion Websites
+4.2 — On-Page SEO Setup
+4.3 — Speed Optimization
+4.4 — Technical SEO
+4.5 — AI-Optimized Content Writing
+4.6 — Indexing & Search Console
 5. Security Fundamentals for AI-Generated Websites
-5.1 ê¢â¬â Web Security Basics (Beginner-Friendly)
-5.2 ê¢â¬â Firebase Security Rules
-5.3 ê¢â¬â HTTPS, SSL & Domain Security
-5.4 ê¢â¬â Form & API Protection
-5.5 ê¢â¬â Access Controls, Backup & Version Control
-5.6 ê¢â¬â Backup & Version Control
-5.6 ê¢â¬â Backup & Version Control
+5.1 — Web Security Basics (Beginner-Friendly)
+5.2 — Firebase Security Rules
+5.3 — HTTPS, SSL & Domain Security
+5.4 — Form & API Protection
+5.5 — Access Controls, Backup & Version Control
+5.6 — Backup & Version Control
+5.6 — Backup & Version Control
 
 
 1.1/5 - AI Website Design Course
 https://t.me/c/3650752323/964
 
-1.2/5 - A FêÂ³rmula do Site de Um êÅ¡nico Ponto de Interesse
+1.2/5 - A Fórmula do Site de Um Único Ponto de Interesse
 https://t.me/c/3650752323/991
 
 1.3/5 - Construindo o site no Firebase Studio
@@ -54,46 +54,46 @@ https://t.me/c/3650752323/1263
 https://t.me/c/3650752323/1274
 
 
-2.0/5 -  AnimaêÂ§êÂ£o + MicrointeraêÂ§êÂµes
-2.0/5 -  IntroduêÂ§êÂ£o ao Motion Design para a Web  
+2.0/5 -  Animação + Microinterações
+2.0/5 -  Introdução ao Motion Design para a Web  
 https://t.me/c/3650752323/1047
 
 2.2/5 - Movimento baseado em rolagem
 https://t.me/c/3650752323/1064
 
-2.3/5 - MicrointeraêÂ§êÂµes
+2.3/5 - Microinterações
 https://t.me/c/3650752323/1082
 
-2.4/5 - TransiêÂ§êÂµes CARCKHêtogrêÂ¡ficas
+2.4/5 - Transições CARCKHêtográficas
 https://t.me/c/3650752323/1109
 
-2.5/5 - IntegraêÂ§êÂ£o de vêÂ­deo com IA (Flow / Veo / Runway)
+2.5/5 - Integração de vídeo com IA (Flow / Veo / Runway)
 https://t.me/c/3650752323/1123
 
-2.6/5 - OtimizaêÂ§êÂ£o para reproduêÂ§êÂ£o fluida
+2.6/5 - Otimização para reprodução fluida
 https://t.me/c/3650752323/1140
 
-2.7/5 - VerificaêÂ§êÂ£o Final
-https://t.me/c/3650752323/11552.0/5 -  AnimaêÂ§êÂ£o + MicrointeraêÂ§êÂµes
-2.0/5 -  IntroduêÂ§êÂ£o ao Motion Design para a Web  
+2.7/5 - Verificação Final
+https://t.me/c/3650752323/11552.0/5 -  Animação + Microinterações
+2.0/5 -  Introdução ao Motion Design para a Web  
 https://t.me/c/3650752323/1047
 
 2.2/5 - Movimento baseado em rolagem
 https://t.me/c/3650752323/1064
 
-2.3/5 - MicrointeraêÂ§êÂµes
+2.3/5 - Microinterações
 https://t.me/c/3650752323/1082
 
-2.4/5 - TransiêÂ§êÂµes CARCKHêtogrêÂ¡ficas
+2.4/5 - Transições CARCKHêtográficas
 https://t.me/c/3650752323/1109
 
-2.5/5 - IntegraêÂ§êÂ£o de vêÂ­deo com IA (Flow / Veo / Runway)
+2.5/5 - Integração de vídeo com IA (Flow / Veo / Runway)
 https://t.me/c/3650752323/1123
 
-2.6/5 - OtimizaêÂ§êÂ£o para reproduêÂ§êÂ£o fluida
+2.6/5 - Otimização para reprodução fluida
 https://t.me/c/3650752323/1140
 
-2.7/5 - VerificaêÂ§êÂ£o Final
+2.7/5 - Verificação Final
 https://t.me/c/3650752323/1155
 
 
@@ -105,16 +105,16 @@ https://t.me/c/3650752323/1155
 
 ---
 
-## ê°Å¸âÂ¹ 1. VariaêÂ§êÂ£o de ESTRUTURA **
+## 🔹 1. Variação de ESTRUTURA **
 
 Ex.: One-page, SaaS, Authority, Creative, Conversion
-ê¢â â Define a ordem e o fluxo do site.
+→ Define a ordem e o fluxo do site.
 
 ---
 
-## ê°Å¸âÂ¹ 2. VariaêÂ§êÂ£o de IDENTIDADE VISUAL
+## 🔹 2. Variação de IDENTIDADE VISUAL
 
-Mesmo conteêÂºdo, sensaêÂ§êÂ£o completamente diferente.
+Mesmo conteúdo, sensação completamente diferente.
 
 Exemplos:
 
@@ -124,27 +124,27 @@ Exemplos:
 * Neo-futurista / cyber
 * Editorial / luxury
 
-ê°Å¸ââ° IA muda cores, tipografia, materiais e contraste.
+👉 IA muda cores, tipografia, materiais e contraste.
 
 ---
 
-## ê°Å¸âÂ¹ 3. VariaêÂ§êÂ£o de MOTION & INTERAêâ¡êÆO
+## 🔹 3. Variação de MOTION & INTERAÇÃO
 
 Define *como o site se move*.
 
 Exemplos:
 
-* Zero motion (estêÂ¡tico, editorial)
-* MicrointeraêÂ§êÂµes sutis
+* Zero motion (estático, editorial)
+* Microinterações sutis
 * Parallax suave
 * Scrollytelling pesado
-* Motion cARCKHêtogrêÂ¡fico
+* Motion cARCKHêtográfico
 
-ê°Å¸ââ° Impacta percepêÂ§êÂ£o de qualidade e modernidade.
+👉 Impacta percepção de qualidade e modernidade.
 
 ---
 
-## ê°Å¸âÂ¹ 4. VariaêÂ§êÂ£o de DENSIDADE DE CONTEêÅ¡DO
+## 🔹 4. Variação de DENSIDADE DE CONTEÚDO
 
 Quanto o site fala.
 
@@ -153,66 +153,66 @@ Exemplos:
 * Ultra minimal (poucas palavras)
 * Equilibrado (copy + visual)
 * Informativo (text-heavy)
-* Visual-first (texto mêÂ­nimo)
+* Visual-first (texto mínimo)
 
-ê°Å¸ââ° IA ajusta espaêÂ§amento, ritmo e hierarquia.
+👉 IA ajusta espaçamento, ritmo e hierarquia.
 
 ---
 
-## ê°Å¸âÂ¹ 5. VariaêÂ§êÂ£o de TIPO DE CTA
+## 🔹 5. Variação de TIPO DE CTA
 
 Define o objetivo principal.
 
 Exemplos:
 
-* ConversêÂ£o direta (Buy / Book / Sign up)
-* ExploraêÂ§êÂ£o (View work / Learn more)
+* Conversão direta (Buy / Book / Sign up)
+* Exploração (View work / Learn more)
 * Relacionamento (Join / Subscribe)
 * Autoridade (Read insights)
 
 ---
 
-## ê°Å¸âÂ¹ 6. VariaêÂ§êÂ£o de DISPOSITIVO-PRIMEIRO
+## 🔹 6. Variação de DISPOSITIVO-PRIMEIRO
 
 Onde o design nasce.
 
 Exemplos:
 
 * Mobile-first (app-like)
-* Desktop-first (cARCKHêtogrêÂ¡fico)
-* Touch-first (quiosque / exposiêÂ§êÂ£o)
+* Desktop-first (cARCKHêtográfico)
+* Touch-first (quiosque / exposição)
 
 ---
 
-## ê°Å¸âÂ¹ 7. VariaêÂ§êÂ£o de TOM DA MARCA
+## 🔹 7. Variação de TOM DA MARCA
 
 Como a marca fala.
 
 Exemplos:
 
-* TêÂ©cnica / corporativa
+* Técnica / corporativa
 * Confiante / premium
 * Criativa / ousada
-* Humana / prêÂ³xima
+* Humana / próxima
 
 ---
 
-## ê°Å¸Â§Â  O MODELO FINAL (direto)
+## 🧠 O MODELO FINAL (direto)
 
-VocêÂªs nêÂ£o têÂªm um modelo de site.
-VocêÂªs têÂªm um framework com mêÂºltiplos eixos de variaêÂ§êÂ£o:
+Vocês não têm um modelo de site.
+Vocês têm um framework com múltiplos eixos de variação:
 
 SITE = Estrutura
      + Identidade Visual
      + Motion
-     + Densidade de ConteêÂºdo
+     + Densidade de Conteúdo
      + Tipo de CTA
      + Dispositivo-primeiro
      + Tom de Voz
 
-ê°Å¸ââ° Isso permite dezenas de combinaêÂ§êÂµes, mantendo:
+👉 Isso permite dezenas de combinações, mantendo:
 
-* ConsistêÂªncia
+* Consistência
 * Qualidade
 * Previsibilidade com IA
 
@@ -220,42 +220,42 @@ SITE = Estrutura
 
 Criei um documento completo, estruturado e profissional no canvas com:
 
-* ExplicaêÂ§êÂ£o clara do Vibecoding
-* DefiniêÂ§êÂ£o do One Prompt Website
+* Explicação clara do Vibecoding
+* Definição do One Prompt Website
 * 5 modelos de estrutura de sites
-* Todos os eixos de variaêÂ§êÂ£o (visual, motion, conteêÂºdo, CTA, etc.)
-* A matriz de decisêÂ£o
-* FinalizaêÂ§êÂ£o com o prompt paramêÂ©trico automêÂ¡tico, pronto para uso
+* Todos os eixos de variação (visual, motion, conteúdo, CTA, etc.)
+* A matriz de decisão
+* Finalização com o prompt paramétrico automático, pronto para uso
 
-ê°Å¸ââ° Esse documento jêÂ¡ estêÂ¡ no nêÂ­vel de:
+👉 Esse documento já está no nível de:
 
-* Material didêÂ¡tico
-* Base de metodologia prêÂ³pria
-* Framework apresentêÂ¡vel para clientes, alunos ou produto
+* Material didático
+* Base de metodologia própria
+* Framework apresentável para clientes, alunos ou produto
 
 
 
-## ê°Å¸Â§Â  Como usar essa tabela
+## 🧠 Como usar essa tabela
 
-* Linha = experiêÂªncia
-* Coluna = decisêÂ£o de design
-* VocêÂª escolhe um preset e sabe exatamente:
+* Linha = experiência
+* Coluna = decisão de design
+* Você escolhe um preset e sabe exatamente:
 
   * Como entra
   * Como se move
   * Como reage
-  * QuêÂ£o intenso êÂ©
+  * Quão intenso é
 
 ---
 
-## ê°Å¸âÅ Leitura rêÂ¡pida (atalhos)
+## 📌 Leitura rápida (atalhos)
 
-* Quer luxo silencioso ê¢â â Premium Calm
-* Quer energia jovem ê¢â â Youth Energy
-* Quer aêÂ§êÂ£o e execuêÂ§êÂ£o ê¢â â Momentum
-* Quer aprendizado profundo ê¢â â Flow Learning
-* Quer impacto e visêÂ£o ê¢â â Future Impact
-* Quer empatia e conexêÂ£o ê¢â â Human Pulse
+* Quer luxo silencioso → Premium Calm
+* Quer energia jovem → Youth Energy
+* Quer ação e execução → Momentum
+* Quer aprendizado profundo → Flow Learning
+* Quer impacto e visão → Future Impact
+* Quer empatia e conexão → Human Pulse
 
 
-por q entender de WEB novamente êÂ© Importante,  estamos em uma mudanca onde o ecommerce comeca incorporar a IA, entao nao êÂ© mais link e sim conteudo e contexto.  entao qual sera o papel da web. como ser relevante nas pesquisas da iapor q entender de WEB novamente êÂ© Importante,  estamos em uma mudanca onde o ecommerce comeca incorporar a IA, entao nao êÂ© mais link e sim conteudo e contexto.  entao qual sera o papel da web. como ser relevante nas pesquisas da ia
+por q entender de WEB novamente é Importante,  estamos em uma mudanca onde o ecommerce comeca incorporar a IA, entao nao é mais link e sim conteudo e contexto.  entao qual sera o papel da web. como ser relevante nas pesquisas da iapor q entender de WEB novamente é Importante,  estamos em uma mudanca onde o ecommerce comeca incorporar a IA, entao nao é mais link e sim conteudo e contexto.  entao qual sera o papel da web. como ser relevante nas pesquisas da ia

@@ -3,40 +3,40 @@
 Diretrizes de Marca
 
 
-* Detalhamento da ê¢â¬â Diretrizes da Marca**, incluindo:
+* Detalhamento da – Diretrizes da Marca**, incluindo:
 
   * Identidade visual (tipografia, cores, formas, materiais)
-  * Motion & animaêÂ§êÂµes (fêÂ­sica de fluidos, parallax, scrolltelling)
-  * ExperiêÂªncia mobile com qualidade premium
-* Aprendizado de como traduzir estêÂ©tica e sensaêÂ§êÂ£o em linguagem clara para IA.
+  * Motion & animações (física de fluidos, parallax, scrolltelling)
+  * Experiência mobile com qualidade premium
+* Aprendizado de como traduzir estética e sensação em linguagem clara para IA.
 
 
-* EstruturaêÂ§êÂ£o da Etapa 3 ê¢â¬â ConteêÂºdo, com:
+* Estruturação da Etapa 3 – Conteúdo, com:
 
-  * SeparaêÂ§êÂ£o clara de cada seêÂ§êÂ£o do site no prompt
-  * DefiniêÂ§êÂ£o de 3 tipos de instruêÂ§êÂµes:
+  * Separação clara de cada seção do site no prompt
+  * Definição de 3 tipos de instruções:
 
-    1. O que entra (conteêÂºdo)
+    1. O que entra (conteúdo)
     2. Como se organiza (UI / layout)
     3. Como deve parecer e se mover (estilo e visual)
-* CriaêÂ§êÂ£o de um modelo final de estrutura de prompt, pronto para ser reutilizado.
-* Exemplo prêÂ¡tico de detalhamento profundo de seêÂ§êÂµes (como a **Hero Section**).
+* Criação de um modelo final de estrutura de prompt, pronto para ser reutilizado.
+* Exemplo prático de detalhamento profundo de seções (como a **Hero Section**).
 
 ===============================
 
 
 ---
 
-## ê°Å¸âÂ¹ 1. VariaêÂ§êÂ£o de ESTRUTURA **
+## 🔹 1. Variação de ESTRUTURA **
 
 Ex.: One-page, SaaS, Authority, Creative, Conversion
-ê¢â â Define a ordem e o fluxo do site.
+→ Define a ordem e o fluxo do site.
 
 ---
 
-## ê°Å¸âÂ¹ 2. VariaêÂ§êÂ£o de IDENTIDADE VISUAL
+## 🔹 2. Variação de IDENTIDADE VISUAL
 
-Mesmo conteêÂºdo, sensaêÂ§êÂ£o completamente diferente.
+Mesmo conteúdo, sensação completamente diferente.
 
 Exemplos:
 
@@ -46,27 +46,27 @@ Exemplos:
 * Neo-futurista / cyber
 * Editorial / luxury
 
-ê°Å¸ââ° IA muda cores, tipografia, materiais e contraste.
+👉 IA muda cores, tipografia, materiais e contraste.
 
 ---
 
-## ê°Å¸âÂ¹ 3. VariaêÂ§êÂ£o de MOTION & INTERAêâ¡êÆO
+## 🔹 3. Variação de MOTION & INTERAÇÃO
 
 Define *como o site se move*.
 
 Exemplos:
 
-* Zero motion (estêÂ¡tico, editorial)
-* MicrointeraêÂ§êÂµes sutis
+* Zero motion (estático, editorial)
+* Microinterações sutis
 * Parallax suave
 * Scrollytelling pesado
-* Motion cARCKHêtogrêÂ¡fico
+* Motion cARCKHêtográfico
 
-ê°Å¸ââ° Impacta percepêÂ§êÂ£o de qualidade e modernidade.
+👉 Impacta percepção de qualidade e modernidade.
 
 ---
 
-## ê°Å¸âÂ¹ 4. VariaêÂ§êÂ£o de DENSIDADE DE CONTEêÅ¡DO
+## 🔹 4. Variação de DENSIDADE DE CONTEÚDO
 
 Quanto o site fala.
 
@@ -75,193 +75,193 @@ Exemplos:
 * Ultra minimal (poucas palavras)
 * Equilibrado (copy + visual)
 * Informativo (text-heavy)
-* Visual-first (texto mêÂ­nimo)
+* Visual-first (texto mínimo)
 
-ê°Å¸ââ° IA ajusta espaêÂ§amento, ritmo e hierarquia.
+👉 IA ajusta espaçamento, ritmo e hierarquia.
 
 ---
 
-## ê°Å¸âÂ¹ 5. VariaêÂ§êÂ£o de TIPO DE CTA
+## 🔹 5. Variação de TIPO DE CTA
 
 Define o objetivo principal.
 
 Exemplos:
 
-* ConversêÂ£o direta (Buy / Book / Sign up)
-* ExploraêÂ§êÂ£o (View work / Learn more)
+* Conversão direta (Buy / Book / Sign up)
+* Exploração (View work / Learn more)
 * Relacionamento (Join / Subscribe)
 * Autoridade (Read insights)
 
 ---
 
-## ê°Å¸âÂ¹ 6. VariaêÂ§êÂ£o de DISPOSITIVO-PRIMEIRO
+## 🔹 6. Variação de DISPOSITIVO-PRIMEIRO
 
 Onde o design nasce.
 
 Exemplos:
 
 * Mobile-first (app-like)
-* Desktop-first (cARCKHêtogrêÂ¡fico)
-* Touch-first (quiosque / exposiêÂ§êÂ£o)
+* Desktop-first (cARCKHêtográfico)
+* Touch-first (quiosque / exposição)
 
 ---
 
-## ê°Å¸âÂ¹ 7. VariaêÂ§êÂ£o de TOM DA MARCA
+## 🔹 7. Variação de TOM DA MARCA
 
 Como a marca fala.
 
 Exemplos:
 
-* TêÂ©cnica / corporativa
+* Técnica / corporativa
 * Confiante / premium
 * Criativa / ousada
-* Humana / prêÂ³xima
+* Humana / próxima
 
 ---
 
-## ê°Å¸Â§Â  O MODELO FINAL (direto)
+## 🧠 O MODELO FINAL (direto)
 
-VocêÂªs nêÂ£o têÂªm um modelo de site.
-VocêÂªs têÂªm um framework com mêÂºltiplos eixos de variaêÂ§êÂ£o:
+Vocês não têm um modelo de site.
+Vocês têm um framework com múltiplos eixos de variação:
 
 SITE = Estrutura
      + Identidade Visual
      + Motion
-     + Densidade de ConteêÂºdo
+     + Densidade de Conteúdo
      + Tipo de CTA
      + Dispositivo-primeiro
      + Tom de Voz
 
-ê°Å¸ââ° Isso permite dezenas de combinaêÂ§êÂµes, mantendo:
+👉 Isso permite dezenas de combinações, mantendo:
 
-* ConsistêÂªncia
+* Consistência
 * Qualidade
 * Previsibilidade com IA
 
-Abaixo estêÂ£o 5 novos presets, cada um com personalidade clara, quando usar e o que muda.
+Abaixo estão 5 novos presets, cada um com personalidade clara, quando usar e o que muda.
 
 ---
 
-## ê°Å¸Â§Â© BASELINE (referêÂªncia)
+## 🧩 BASELINE (referência)
 
-### Preset 0 ê¢â¬â Premium Calm (Atual)
+### Preset 0 — Premium Calm (Atual)
 
 Personalidade:
-Elegante êÂ· Educacional êÂ· Confiante êÂ· Atemporal
+Elegante · Educacional · Confiante · Atemporal
 
-CaracterêÂ­sticas:
+Características:
 
 * Dark base
 * Glassmorphism sutil
 * Motion suave e lento
-* Ritmo espaêÂ§ado
+* Ritmo espaçado
 * Poucas cores, muito contraste
 
-ê°Å¸ââ° Este êÂ© o padrêÂ£o institucional.
+👉 Este é o padrão institucional.
 
 ---
 
-# ê°Å¸âÂ¥ NOVOS PRESETS
+# 🔥 NOVOS PRESETS
 
 ---
 
-## ê°Å¸Å½Â¨ PRESET 1 ê¢â¬â Youth Energy
+## 🎨 PRESET 1 — Youth Energy
 
 Personalidade:
-Jovem êÂ· Curioso êÂ· Vivo êÂ· Inspirador
+Jovem · Curioso · Vivo · Inspirador
 
 O que muda:
 
 * Gradientes vivos (azul, roxo, ciano)
-* Motion contêÂ­nuo no background
-* êÂcones animados em loop lento
+* Motion contínuo no background
+* Ícones animados em loop lento
 * Headlines com gradiente animado
-* Ritmo visual mais rêÂ¡pido
+* Ritmo visual mais rápido
 
 Usar quando:
-Comunidade, onboarding, conteêÂºdo introdutêÂ³rio.
+Comunidade, onboarding, conteúdo introdutório.
 
 ---
 
-## ê¢Å¡Â¡ PRESET 2 ê¢â¬â Momentum
+## ⚡ PRESET 2 — Momentum
 
 Personalidade:
-AêÂ§êÂ£o êÂ· Progresso êÂ· ConstruêÂ§êÂ£o êÂ· ExecuêÂ§êÂ£o
+Ação · Progresso · Construção · Execução
 
 O que muda:
 
 * Scroll-driven animations
 * Stagger forte em entradas
-* Micro feedback em cada interaêÂ§êÂ£o
-* SeêÂ§êÂµes com sensaêÂ§êÂ£o de avanêÂ§o
+* Micro feedback em cada interação
+* Seções com sensação de avanço
 * CTAs mais frequentes
 
 Usar quando:
-Cursos prêÂ¡ticos, automaêÂ§êÂ£o, ê¢â¬ÅmêÂ£os na massaê¢â¬Â.
+Cursos práticos, automação, “mãos na massaê¢â¬Â.
 
 ---
 
-## ê°Å¸ÅÅ  PRESET 3 ê¢â¬â Flow Learning
+## 🌊 PRESET 3 — Flow Learning
 
 Personalidade:
-Fluidez êÂ· ConexêÂ£o êÂ· Aprendizado contêÂ­nuo
+Fluidez · Conexão · Aprendizado contínuo
 
 O que muda:
 
 * Parallax mais presente
-* TransiêÂ§êÂµes orgêÂ¢nicas
-* SeêÂ§êÂµes conectadas visualmente
+* Transições orgânicas
+* Seções conectadas visualmente
 * Motion que guia o olhar
 * Menos quebras duras
 
 Usar quando:
-Trilhas educacionais, storytelling, explicaêÂ§êÂµes profundas.
+Trilhas educacionais, storytelling, explicações profundas.
 
 ---
 
-## ê°Å¸Å¡â¬ PRESET 4 ê¢â¬â Future Impact
+## 🚀 PRESET 4 — Future Impact
 
 Personalidade:
-Futurista êÂ· VisionêÂ¡rio êÂ· Provocador
+Futurista · Visionário · Provocador
 
 O que muda:
 
 * Neon accents pontuais
-* PartêÂ­culas, grids, luzes
-* Motion mais dramêÂ¡tico
+* Partículas, grids, luzes
+* Motion mais dramático
 * Tipografia grande e ousada
 * Alto contraste visual
 
 Usar quando:
-Manifestos, lanêÂ§amentos, keynote, visêÂ£o de futuro.
+Manifestos, lançamentos, keynote, visão de futuro.
 
 ---
 
-## ê¢ÂÂ¤ê¯Â¸Â PRESET 5 ê¢â¬â Human Pulse
+## ❤️ PRESET 5 — Human Pulse
 
 Personalidade:
-Humano êÂ· EmpêÂ¡tico êÂ· PrêÂ³ximo êÂ· Inspirador
+Humano · Empático · Próximo · Inspirador
 
 O que muda:
 
-* Paleta mais quente (coral, lilêÂ¡s, azul claro)
+* Paleta mais quente (coral, lilás, azul claro)
 * Motion suave mas expressivo
 * Textos com entrada progressiva
-* Elementos orgêÂ¢nicos
-* EspaêÂ§os acolhedores
+* Elementos orgânicos
+* Espaços acolhedores
 
 Usar quando:
-HistêÂ³rias, comunidade, comportamento humano, empatia.
+Histórias, comunidade, comportamento humano, empatia.
 
 ---
 
-## ê°Å¸Â§Â  COMO PENSAR OS PRESETS
+## 🧠 COMO PENSAR OS PRESETS
 
 Cada preset mexe apenas em:
 
-* ê°Å¸Å½Â¨ Cor
-* ê°Å¸Å½Â¥ Motion
-* ê°Å¸Å½Â¶ Ritmo
+* 🎨 Cor
+* 🎥 Motion
+* 🎶 Ritmo
 
 E nunca em:
 ê¢ÂÅ Estrutura
@@ -270,33 +270,33 @@ E nunca em:
 
 ---
 
-## ê°Å¸âÅ FRASE DE POSICIONAMENTO
+## 📌 FRASE DE POSICIONAMENTO
 
-> ê¢â¬ÅARCKHê AI has one structure, one message, and multiple experiential presets.ê¢â¬Â
+> “ARCKHê AI has one structure, one message, and multiple experiential presets.ê¢â¬Â
 
-Abaixo vou deixar explêÂ­cita a diferenêÂ§a de animaêÂ§êÂ£o, de forma visualizêÂ¡vel, comparêÂ¡vel e acionêÂ¡vel.
-Pense nisso como nêÂ­veis de intensidade e tipos de movimento, nêÂ£o sêÂ³ ê¢â¬Åmais ou menos animaêÂ§êÂ£oê¢â¬Â.
+Abaixo vou deixar explícita a diferença de animação, de forma visualizável, comparável e acionável.
+Pense nisso como níveis de intensidade e tipos de movimento, não só “mais ou menos animaçãoê¢â¬Â.
 
 ---
 
-# ê°Å¸Å½Â¥ MATRIZ DE MOTION ê¢â¬â DIFERENêâ¡AS REAIS ENTRE PRESETS
+# 🎥 MATRIZ DE MOTION — DIFERENÇAS REAIS ENTRE PRESETS
 
-Vou usar 4 dimensêÂµes de animaêÂ§êÂ£o, porque êÂ© assim que designers e devs realmente diferenciam motion:
+Vou usar 4 dimensões de animação, porque é assim que designers e devs realmente diferenciam motion:
 
 1. Entrada (Entrance)
 2. Scroll (Scroll-driven)
 3. Loop / Background
-4. InteraêÂ§êÂ£o (Hover / Feedback)
+4. Interação (Hover / Feedback)
 
 ---
 
-## ê°Å¸Å¸Â¢ PRESET 0 ê¢â¬â Premium Calm (Atual)
+## 🟢 PRESET 0 — Premium Calm (Atual)
 
 Entrada
 
-* Fade + translateY (8ê¢â¬â12px)
-* DuraêÂ§êÂ£o: 0.6ê¢â¬â0.8s
-* Delay mêÂ­nimo
+* Fade + translateY (8–12px)
+* Duração: 0.6–0.8s
+* Delay mínimo
 
 Scroll
 
@@ -305,26 +305,26 @@ Scroll
 
 Loop / Background
 
-* Muito sutil (quase imperceptêÂ­vel)
-* Ex: leve noise ou gradiente estêÂ¡tico
+* Muito sutil (quase imperceptível)
+* Ex: leve noise ou gradiente estático
 
-InteraêÂ§êÂ£o
+Interação
 
 * Hover simples
 * Opacity / color change
 
-ê°Å¸ââ° *Motion quase invisêÂ­vel ê¢â â luxo silencioso*
+👉 *Motion quase invisível → luxo silencioso*
 
 ---
 
-## ê°Å¸Å½Â¨ PRESET 1 ê¢â¬â Youth Energy
+## 🎨 PRESET 1 — Youth Energy
 
 Entrada
 
-* Scale + fade (0.95 ê¢â â 1)
-* TranslateY mais curto (4ê¢â¬â6px)
-* DuraêÂ§êÂ£o: 0.4ê¢â¬â0.5s
-* Stagger visêÂ­vel entre elementos
+* Scale + fade (0.95 → 1)
+* TranslateY mais curto (4–6px)
+* Duração: 0.4–0.5s
+* Stagger visível entre elementos
 
 Scroll
 
@@ -336,7 +336,7 @@ Loop / Background
 * Gradientes animados
 * Blobs ou waves lentos (loop infinito)
 
-InteraêÂ§êÂ£o
+Interação
 
 * Hover com:
 
@@ -344,17 +344,17 @@ InteraêÂ§êÂ£o
   * Micro scale (1.02)
   * Cor animada
 
-ê°Å¸ââ° *Site ê¢â¬Årespiraê¢â¬Â o tempo todo*
+👉 *Site “respiraê¢â¬Â o tempo todo*
 
 ---
 
-## ê¢Å¡Â¡ PRESET 2 ê¢â¬â Momentum
+## ⚡ PRESET 2 — Momentum
 
 Entrada
 
 * Entrada lateral (X axis)
 * Stagger agressivo
-* DuraêÂ§êÂ£o curta (0.3ê¢â¬â0.4s)
+* Duração curta (0.3–0.4s)
 
 Scroll
 
@@ -362,30 +362,30 @@ Scroll
 
   * Progresso
   * Barras
-  * SeêÂ§êÂµes que ê¢â¬Åempurramê¢â¬Â a prêÂ³xima
+  * Seções que “empurramê¢â¬Â a próxima
 
 Loop / Background
 
-* Quase nenhum (foco em aêÂ§êÂ£o)
+* Quase nenhum (foco em ação)
 
-InteraêÂ§êÂ£o
+Interação
 
 * Click feedback:
 
   * Compress (scale 0.97)
   * Bounce curto ao soltar
 
-ê°Å¸ââ° *SensaêÂ§êÂ£o de avanêÂ§o constante*
+👉 *Sensação de avanço constante*
 
 ---
 
-## ê°Å¸ÅÅ  PRESET 3 ê¢â¬â Flow Learning
+## 🌊 PRESET 3 — Flow Learning
 
 Entrada
 
 * Morph + fade
 * Elementos entram conectados
-* DuraêÂ§êÂ£o longa (0.8ê¢â¬â1s)
+* Duração longa (0.8–1s)
 
 Scroll
 
@@ -396,147 +396,147 @@ Scroll
 
 Loop / Background
 
-* Fluxos contêÂ­nuos
-* Linhas, partêÂ­culas ou ribbons lentos
+* Fluxos contínuos
+* Linhas, partículas ou ribbons lentos
 
-InteraêÂ§êÂ£o
+Interação
 
 * Hover quase inexistente
 * Foco em leitura fluida
 
-ê°Å¸ââ° *Scroll vira narrativa*
+👉 *Scroll vira narrativa*
 
 ---
 
-## ê°Å¸Å¡â¬ PRESET 4 ê¢â¬â Future Impact
+## 🚀 PRESET 4 — Future Impact
 
 Entrada
 
 * Hard cuts + reveal masks
 * Clip-path animations
-* DuraêÂ§êÂ£o mêÂ©dia (0.5ê¢â¬â0.6s)
+* Duração média (0.5–0.6s)
 
 Scroll
 
 * Trigger forte:
 
-  * SeêÂ§êÂµes ê¢â¬Åativamê¢â¬Â
-  * MudanêÂ§as de estado
+  * Seções “ativamê¢â¬Â
+  * Mudanças de estado
 
 Loop / Background
 
-* PartêÂ­culas ativas
+* Partículas ativas
 * Grids 3D
 * Luz pulsante
 
-InteraêÂ§êÂ£o
+Interação
 
-* Hover dramêÂ¡tico:
+* Hover dramático:
 
   * Glow forte
   * Distortion leve
 
-ê°Å¸ââ° *Motion como espetêÂ¡culo*
+👉 *Motion como espetáculo*
 
 ---
 
-## ê¢ÂÂ¤ê¯Â¸Â PRESET 5 ê¢â¬â Human Pulse
+## ❤️ PRESET 5 — Human Pulse
 
 Entrada
 
-* Fade + scale orgêÂ¢nico
+* Fade + scale orgânico
 * Timing irregular (mais humano)
 
 Scroll
 
 * Scroll suave
-* Pouca interrupêÂ§êÂ£o
+* Pouca interrupção
 
 Loop / Background
 
-* Movimento orgêÂ¢nico lento
-* Nada geomêÂ©trico
+* Movimento orgânico lento
+* Nada geométrico
 
-InteraêÂ§êÂ£o
+Interação
 
 * Hover emocional:
 
   * Cor quente
   * Micro movimento lateral
 
-ê°Å¸ââ° *Motion transmite empatia*
+👉 *Motion transmite empatia*
 
 ---
 
-## ê°Å¸Â§Â  RESUMO VISUAL (bem direto)
+## 🧠 RESUMO VISUAL (bem direto)
 
 | Preset        | Intensidade    | Tipo de Motion |
 | ------------- | -------------- | -------------- |
-| Premium Calm  | ê°Å¸âÂ¹ Muito baixa | InvisêÂ­vel      |
-| Youth Energy  | ê°Å¸âÂ¸ MêÂ©dia       | Viva           |
-| Momentum      | ê°Å¸âÂ¶ Alta        | Direcional     |
-| Flow Learning | ê°Å¸âÂ¹ê°Å¸âÂ¸ MêÂ©dia     | ContêÂ­nua       |
-| Future Impact | ê°Å¸âÂ¥ Muito alta  | DramêÂ¡tica      |
-| Human Pulse   | ê°Å¸âÂ¸ MêÂ©dia       | OrgêÂ¢nica       |
+| Premium Calm  | 🔹 Muito baixa | Invisível      |
+| Youth Energy  | 🔸 Média       | Viva           |
+| Momentum      | 🔶 Alta        | Direcional     |
+| Flow Learning | 🔹🔸 Média     | Contínua       |
+| Future Impact | 🔥 Muito alta  | Dramática      |
+| Human Pulse   | 🔸 Média       | Orgânica       |
 
 ---
 
 ## FRASE FINAL (importante)
 
-> Agora sim: cada preset tem um comportamento de animaêÂ§êÂ£o claramente diferente, nêÂ£o sêÂ³ um ê¢â¬Åclimaê¢â¬Â.
+> Agora sim: cada preset tem um comportamento de animação claramente diferente, não só um “climaê¢â¬Â.
 
-## ê°Å¸Â§Â  Como usar essa tabela
+## 🧠 Como usar essa tabela
 
-* Linha = experiêÂªncia
-* Coluna = decisêÂ£o de design
-* VocêÂª escolhe um preset e sabe exatamente:
+* Linha = experiência
+* Coluna = decisão de design
+* Você escolhe um preset e sabe exatamente:
 
   * Como entra
   * Como se move
   * Como reage
-  * QuêÂ£o intenso êÂ©
+  * Quão intenso é
 
 ---
 
-## ê°Å¸âÅ Leitura rêÂ¡pida (atalhos)
+## 📌 Leitura rápida (atalhos)
 
-* Quer luxo silencioso ê¢â â Premium Calm
-* Quer energia jovem ê¢â â Youth Energy
-* Quer aêÂ§êÂ£o e execuêÂ§êÂ£o ê¢â â Momentum
-* Quer aprendizado profundo ê¢â â Flow Learning
-* Quer impacto e visêÂ£o ê¢â â Future Impact
-* Quer empatia e conexêÂ£o ê¢â â Human Pulse
+* Quer luxo silencioso → Premium Calm
+* Quer energia jovem → Youth Energy
+* Quer ação e execução → Momentum
+* Quer aprendizado profundo → Flow Learning
+* Quer impacto e visão → Future Impact
+* Quer empatia e conexão → Human Pulse
 
-Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
-
----
-
-# ê°Å¸Â§Â  O QUE REALMENTE ACONTECE EM CADA DIMENSêÆO
+Pense assim: cada coluna altera o “estado do sistemaê¢â¬Â.
 
 ---
 
-## 1ê¯Â¸Âê¢ÆÂ£ PRESET ê¢â¬â *troca de estado global*
+# 🧠 O QUE REALMENTE ACONTECE EM CADA DIMENSÃO
+
+---
+
+## 1ê¯Â¸Âê¢ÆÂ£ PRESET — *troca de estado global*
 
 ### O que acontece de verdade
 
-* Um estado global êÂ© ativado (`preset = 'youth'`, por exemplo)
-* Tokens visuais e de motion sêÂ£o trocados
-* Nenhum conteêÂºdo muda, sêÂ³ o comportamento do sistema
+* Um estado global é ativado (`preset = 'youth'`, por exemplo)
+* Tokens visuais e de motion são trocados
+* Nenhum conteúdo muda, só o comportamento do sistema
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅO site continua o mesmo, mas parece outro.ê¢â¬Â
+> “O site continua o mesmo, mas parece outro.ê¢â¬Â
 
 ---
 
-## 2ê¯Â¸Âê¢ÆÂ£ PERSONALIDADE ê¢â¬â *reprogramaêÂ§êÂ£o emocional*
+## 2ê¯Â¸Âê¢ÆÂ£ PERSONALIDADE — *reprogramação emocional*
 
 ### O que acontece
 
 * O sistema redefine:
 
-  * Velocidade mêÂ©dia das animaêÂ§êÂµes
-  * Quantidade de estêÂ­mulo visual
+  * Velocidade média das animações
+  * Quantidade de estímulo visual
   * Peso dos elementos
 
 ### Exemplo real
@@ -544,20 +544,20 @@ Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
 * Personalidade calma:
 
   * Tudo entra devagar
-  * Nada ê¢â¬Åchama atenêÂ§êÂ£oê¢â¬Â
+  * Nada “chama atençãoê¢â¬Â
 * Personalidade ativa:
 
   * Elementos competem levemente pelo olhar
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅEsse site êÂ© tranquiloê¢â¬Â
+> “Esse site é tranquiloê¢â¬Â
 > ou
-> ê¢â¬ÅEsse site êÂ© energêÂ©ticoê¢â¬Â
+> “Esse site é energéticoê¢â¬Â
 
 ---
 
-## 3ê¯Â¸Âê¢ÆÂ£ CORES ê¢â¬â *ativaêÂ§êÂ£o sensorial*
+## 3ê¯Â¸Âê¢ÆÂ£ CORES — *ativação sensorial*
 
 ### O que acontece
 
@@ -572,25 +572,25 @@ Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
 
 * Calm:
 
-  * Cor sêÂ³ reforêÂ§a hierarquia
+  * Cor só reforça hierarquia
 * Energy:
 
   * Cor guia o olhar ativamente
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅSei onde olhar sem pensarê¢â¬Â
+> “Sei onde olhar sem pensarê¢â¬Â
 
 ---
 
-## 4ê¯Â¸Âê¢ÆÂ£ ENTRADA (ENTRANCE) ê¢â¬â *primeiro impacto cognitivo*
+## 4ê¯Â¸Âê¢ÆÂ£ ENTRADA (ENTRANCE) — *primeiro impacto cognitivo*
 
 ### O que acontece
 
 * Cada elemento recebe:
 
-  * Tipo de animaêÂ§êÂ£o
-  * DuraêÂ§êÂ£o
+  * Tipo de animação
+  * Duração
   * Delay
 * A IA / engine decide como o olho percorre a tela
 
@@ -598,20 +598,20 @@ Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
 
 * Fade lento:
 
-  * O cêÂ©rebro relaxa
-* Slide rêÂ¡pido:
+  * O cérebro relaxa
+* Slide rápido:
 
-  * O cêÂ©rebro entra em modo aêÂ§êÂ£o
+  * O cérebro entra em modo ação
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅIsso êÂ© calmoê¢â¬Â
+> “Isso é calmoê¢â¬Â
 > ou
-> ê¢â¬ÅIsso êÂ© rêÂ¡pido e diretoê¢â¬Â
+> “Isso é rápido e diretoê¢â¬Â
 
 ---
 
-## 5ê¯Â¸Âê¢ÆÂ£ SCROLL ê¢â¬â *controle de narrativa*
+## 5ê¯Â¸Âê¢ÆÂ£ SCROLL — *controle de narrativa*
 
 ### O que acontece
 
@@ -624,20 +624,20 @@ Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
 
 * Scroll neutro:
 
-  * Leitura contêÂ­nua
+  * Leitura contínua
 * Scroll-driven:
 
-  * SeêÂ§êÂµes ê¢â¬Årespondemê¢â¬Â ao avanêÂ§o
+  * Seções “respondemê¢â¬Â ao avanço
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅEstou lendoê¢â¬Â
+> “Estou lendoê¢â¬Â
 > ou
-> ê¢â¬ÅEstou avanêÂ§andoê¢â¬Â
+> “Estou avançandoê¢â¬Â
 
 ---
 
-## 6ê¯Â¸Âê¢ÆÂ£ BACKGROUND MOTION ê¢â¬â *sensaêÂ§êÂ£o de vida*
+## 6ê¯Â¸Âê¢ÆÂ£ BACKGROUND MOTION — *sensação de vida*
 
 ### O que acontece
 
@@ -649,54 +649,54 @@ Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
 
 ### Exemplo real
 
-* Fundo estêÂ¡tico:
+* Fundo estático:
 
-  * Interface sêÂ³lida
+  * Interface sólida
 * Fundo vivo:
 
-  * Interface ê¢â¬Årespiraê¢â¬Â
+  * Interface “respiraê¢â¬Â
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅIsso parece vivoê¢â¬Â
+> “Isso parece vivoê¢â¬Â
 > ou
-> ê¢â¬ÅIsso parece estêÂ¡ticoê¢â¬Â
+> “Isso parece estáticoê¢â¬Â
 
 ---
 
-## 7ê¯Â¸Âê¢ÆÂ£ INTERAêâ¡êÆO (HOVER / CLICK) ê¢â¬â *confirmaêÂ§êÂ£o de controle*
+## 7ê¯Â¸Âê¢ÆÂ£ INTERAÇÃO (HOVER / CLICK) — *confirmação de controle*
 
 ### O que acontece
 
-* Cada aêÂ§êÂ£o gera:
+* Cada ação gera:
 
   * Feedback visual
-  * Feedback fêÂ­sico (scale, compress)
-* O sistema confirma: ê¢â¬Åeu ouvi vocêÂªê¢â¬Â
+  * Feedback físico (scale, compress)
+* O sistema confirma: “eu ouvi vocêÂªê¢â¬Â
 
 ### Exemplo real
 
 * Sem feedback:
 
-  * InseguranêÂ§a
+  * Insegurança
 * Feedback rico:
 
-  * ConfianêÂ§a
+  * Confiança
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅIsso responde bemê¢â¬Â
+> “Isso responde bemê¢â¬Â
 
 ---
 
-## 8ê¯Â¸Âê¢ÆÂ£ INTENSIDADE ê¢â¬â *carga cognitiva total*
+## 8ê¯Â¸Âê¢ÆÂ£ INTENSIDADE — *carga cognitiva total*
 
 ### O que acontece
 
 * O sistema regula:
 
-  * Quantos estêÂ­mulos simultêÂ¢neos existem
-  * Quanto tempo o usuêÂ¡rio precisa processar
+  * Quantos estímulos simultâneos existem
+  * Quanto tempo o usuário precisa processar
 
 ### Exemplo real
 
@@ -707,80 +707,80 @@ Pense assim: cada coluna altera o ê¢â¬Åestado do sistemaê¢â¬Â.
 
   * Ideal para impacto
 
-### O usuêÂ¡rio percebe
+### O usuário percebe
 
-> ê¢â¬ÅConsigo ficar aquiê¢â¬Â
+> “Consigo ficar aquiê¢â¬Â
 > ou
-> ê¢â¬ÅIsso me empolgaê¢â¬Â
+> “Isso me empolgaê¢â¬Â
 
 ---
 
-## ê°Å¸Â§Â  COMO TUDO SE COMBINA (o ponto-chave)
+## 🧠 COMO TUDO SE COMBINA (o ponto-chave)
 
 Nenhuma coluna age sozinha.
 
-Quando vocêÂª muda intensidade, o sistema automaticamente:
+Quando você muda intensidade, o sistema automaticamente:
 
-* Ajusta duraêÂ§êÂ£o
+* Ajusta duração
 * Ajusta delays
 * Ajusta quantidade de motion
 * Ajusta contraste
 
-ê°Å¸ââ° êâ° um sistema de compensaêÂ§êÂ£o, nêÂ£o de soma.
+👉 É um sistema de compensação, não de soma.
 
 ---
 
 ## FRASE MAIS IMPORTANTE
 
-> **VocêÂª nêÂ£o estêÂ¡ mudando animaêÂ§êÂµes.
-> VocêÂª estêÂ¡ mudando o comportamento cognitivo da interface.**
+> **Você não está mudando animações.
+> Você está mudando o comportamento cognitivo da interface.**
 
-## ê°Å¸Å½Â¨ COMPARAêâ¡êÆO VISUAL ê¢â¬â ANDYNOCODE vs ARCKHê AI
+## 🎨 COMPARAÇÃO VISUAL — ANDYNOCODE vs ARCKHê AI
 
-| DimensêÂ£o Visual        | ANDYNOCODE (Original)             | ARCKHê AI (Atual)                  | O que muda na prêÂ¡tica                                  |
+| Dimensão Visual        | ANDYNOCODE (Original)             | ARCKHê AI (Atual)                  | O que muda na prática                                  |
 | ---------------------- | --------------------------------- | ----------------------------------- | ------------------------------------------------------ |
-| Objetivo visual    | Performance, marketing, conversêÂ£o | EducaêÂ§êÂ£o, transformaêÂ§êÂ£o, movimento  | O site deixa de ê¢â¬Åvenderê¢â¬Â e passa a ensinar e guiar |
-| Primeira impressêÂ£o | Impacto comercial imediato        | ConfianêÂ§a + acolhimento intelectual | Menos agressivo, mais convidativo                      |
-| Paleta base        | Dark + azul metêÂ¡lico              | Dark + azul/violeta educacional     | Tons mais humanos e cognitivos                         |
-| Uso de cor         | Acentos raros, têÂ©cnicos           | Acentos narrativos e didêÂ¡ticos      | Cor passa a explicar, nêÂ£o sêÂ³ destacar              |
-| Contraste          | Alto, orientado a CTA             | MêÂ©dio-alto, orientado êÂ  leitura     | Menos fadiga visual                                    |
-| Tipografia         | Muito grande, agressiva           | Grande, clara, pedagêÂ³gica           | Menos ê¢â¬Åmarketing shoutê¢â¬Â, mais clareza                  |
-| Ritmo visual       | RêÂ¡pido, direto                    | Ritmo variêÂ¡vel, respirado           | EspaêÂ§os para reflexêÂ£o                                  |
-| Glassmorphism      | Forte, ê¢â¬Åtech premiumê¢â¬Â             | Suave, ê¢â¬Åcamada de conhecimentoê¢â¬Â     | Menos espetêÂ¡culo, mais funêÂ§êÂ£o                          |
+| Objetivo visual    | Performance, marketing, conversão | Educação, transformação, movimento  | O site deixa de “venderê¢â¬Â e passa a ensinar e guiar |
+| Primeira impressão | Impacto comercial imediato        | Confiança + acolhimento intelectual | Menos agressivo, mais convidativo                      |
+| Paleta base        | Dark + azul metálico              | Dark + azul/violeta educacional     | Tons mais humanos e cognitivos                         |
+| Uso de cor         | Acentos raros, técnicos           | Acentos narrativos e didáticos      | Cor passa a explicar, não só destacar              |
+| Contraste          | Alto, orientado a CTA             | Médio-alto, orientado à leitura     | Menos fadiga visual                                    |
+| Tipografia         | Muito grande, agressiva           | Grande, clara, pedagógica           | Menos “marketing shoutê¢â¬Â, mais clareza                  |
+| Ritmo visual       | Rápido, direto                    | Ritmo variável, respirado           | Espaços para reflexão                                  |
+| Glassmorphism      | Forte, “tech premiumê¢â¬Â             | Suave, “camada de conhecimentoê¢â¬Â     | Menos espetáculo, mais função                          |
 | Motion geral       | Controlado, funcional             | Fluido, narrativo                   | Motion passa a guiar aprendizado                   |
-| Scroll behavior    | Linear                            | Narrativo / progressivo             | Scroll vira parte da experiêÂªncia                       |
-| Background         | Abstrato tech, neutro             | Abstrato educacional, vivo          | Fundo ê¢â¬Årespiraê¢â¬Â mais                                   |
-| MicrointeraêÂ§êÂµes    | TêÂ©cnicas (hover clean)            | Humanizadas (feedback suave)        | Interface parece mais viva                             |
-| CTAs               | Fortes, frequentes                | Convidativos, espaêÂ§ados             | Menos pressêÂ£o, mais adesêÂ£o                             |
-| SensaêÂ§êÂ£o final     | Produto premium                   | Ecossistema educacional             | De site para ambiente                              |
+| Scroll behavior    | Linear                            | Narrativo / progressivo             | Scroll vira parte da experiência                       |
+| Background         | Abstrato tech, neutro             | Abstrato educacional, vivo          | Fundo “respiraê¢â¬Â mais                                   |
+| Microinterações    | Técnicas (hover clean)            | Humanizadas (feedback suave)        | Interface parece mais viva                             |
+| CTAs               | Fortes, frequentes                | Convidativos, espaçados             | Menos pressão, mais adesão                             |
+| Sensação final     | Produto premium                   | Ecossistema educacional             | De site para ambiente                              |
 
 ---
 
-## ê°Å¸Â§Â  LEITURA RêÂPIDA (diferenêÂ§a-chave)
+## 🧠 LEITURA RÁPIDA (diferença-chave)
 
 * ANDYNOCODE
-  ê¢â â *ê¢â¬ÅConfie em nêÂ³s, converta agora.ê¢â¬Â*
+  → *“Confie em nós, converta agora.ê¢â¬Â*
 
 * ARCKHê AI
-  ê¢â â *ê¢â¬ÅAprenda, entenda, transforme-se.ê¢â¬Â*
+  → *“Aprenda, entenda, transforme-se.ê¢â¬Â*
 
 ---
 
-## ê°Å¸âÅ FRASE DE POSICIONAMENTO VISUAL
+## 📌 FRASE DE POSICIONAMENTO VISUAL
 
-> **ANDYNOCODE êÂ© performance orientada a conversêÂ£o.
-> ARCKHê AI êÂ© clareza orientada êÂ  transformaêÂ§êÂ£o.**
+> **ANDYNOCODE é performance orientada a conversão.
+> ARCKHê AI é clareza orientada à transformação.**
 
 ## RESPOSTA CURTA (objetiva)
 
-ê°Å¸ââ° Se a landing page do ARCKHê AI for de conversêÂ£o, ela NêÆO pode usar o mesmo comportamento visual da versêÂ£o educacional.
+👉 Se a landing page do ARCKHê AI for de conversão, ela NÃO pode usar o mesmo comportamento visual da versão educacional.
 
-Ela precisa mudar o modo cognitivo do usuêÂ¡rio:
+Ela precisa mudar o modo cognitivo do usuário:
 
-* de *aprendizado* ê¢â â para *decisêÂ£o*
-* de *exploraêÂ§êÂ£o* ê¢â â para *aêÂ§êÂ£o*
+* de *aprendizado* → para *decisão*
+* de *exploração* → para *ação*
 
-Isso êÂ© design de conversêÂ£o, nêÂ£o estêÂ©tica bonita.
+Isso é design de conversão, não estética bonita.
 
 ---
 
@@ -788,66 +788,66 @@ Isso êÂ© design de conversêÂ£o, nêÂ£o estêÂ©tica bonita.
 
 Muita gente acha que:
 
-> ê¢â¬ÅêÂ© sêÂ³ colocar um botêÂ£o de CTAê¢â¬Â
+> “é só colocar um botão de CTAê¢â¬Â
 
 ê¢ÂÅ Errado.
 
 Se o ritmo, motion e hierarquia continuam educacionais,
-o cêÂ©rebro do usuêÂ¡rio nêÂ£o entra em modo de decisêÂ£o.
+o cérebro do usuário não entra em modo de decisão.
 
 ---
 
-## O QUE PRECISA MUDAR (na prêÂ¡tica)
+## O QUE PRECISA MUDAR (na prática)
 
-Abaixo estêÂ¡ uma comparaêÂ§êÂ£o direta entre:
+Abaixo está uma comparação direta entre:
 
 * ARCKHê AI Educacional
-* ARCKHê AI ConversêÂ£o
+* ARCKHê AI Conversão
 
 ---
 
 
-## COMO FICARIA UMA LANDING DE CONVERSêÆO DO ARCKHê
+## COMO FICARIA UMA LANDING DE CONVERSÃO DO ARCKHê
 
 ### Estrutura ideal
 
 HERO (oferta clara)
-BENEFêÂCIOS (rêÂ¡pidos)
-PROVA (nêÂºmeros, depoimentos)
-O QUE VOCêÅ  VAI APRENDER
+BENEFÍCIOS (rápidos)
+PROVA (números, depoimentos)
+O QUE VOCÊ VAI APRENDER
 CTA FORTE
 FOOTER MINIMAL
 
 ---
 
-## EXEMPLO DE HERO (conversêÂ£o)
+## EXEMPLO DE HERO (conversão)
 
 Headline:
 
-> Learn how to work with AI ê¢â¬â and turn knowledge into action.
+> Learn how to work with AI — and turn knowledge into action.
 
 Subheadline:
 
 > A practical framework to communicate with machines, automate ideas, and understand people.
 
 CTA:
-ê°Å¸ââ° Start now
-ê°Å¸ââ° Join ARCKHê AI
+👉 Start now
+👉 Join ARCKHê AI
 
 ---
 
 ## FRASE MAIS IMPORTANTE (guarde isso)
 
-> **EducaêÂ§êÂ£o prepara.
-> ConversêÂ£o empurra.**
+> **Educação prepara.
+> Conversão empurra.**
 
-Ambas sêÂ£o vêÂ¡lidas, mas nêÂ£o podem usar o mesmo comportamento visual.
+Ambas são válidas, mas não podem usar o mesmo comportamento visual.
 
 ---
 
-## CONCLUSêÆO DIRETA
+## CONCLUSÃO DIRETA
 
-Sim, se o objetivo for conversêÂ£o, o ARCKHê AI:
+Sim, se o objetivo for conversão, o ARCKHê AI:
 
 * Deve mudar ritmo
 * Deve aumentar contraste
@@ -855,17 +855,17 @@ Sim, se o objetivo for conversêÂ£o, o ARCKHê AI:
 * Deve usar motion direcional
 * Deve repetir CTA
 
-ê°Å¸ââ° O conteêÂºdo pode ser o mesmo.
-ê°Å¸ââ° A experiêÂªncia nêÂ£o pode.
+👉 O conteúdo pode ser o mesmo.
+👉 A experiência não pode.
 
-# ê°Å¸âÂ° NOVOS PRESETS DE VENDAS ê¢â¬â ARCKHê AI
+# 💰 NOVOS PRESETS DE VENDAS — ARCKHê AI
 
-> Estes presets nêÂ£o sêÂ£o educacionais.
+> Estes presets não são educacionais.
 > Eles existem para converter.
 
 ---
 
-## ê°Å¸âÂ¥ PRESET 6 ê¢â¬â Sales Focused (Forte)
+## 🔥 PRESET 6 — Sales Focused (Forte)
 
 ### Objetivo
 
@@ -879,40 +879,40 @@ Ideal para:
 
 ---
 
-### ê°Å¸Â§Â  Estado cognitivo ativado
+### 🧠 Estado cognitivo ativado
 
-> ê¢â¬ÅIsso êÂ© claro, faz sentido e vale a pena.ê¢â¬Â
+> “Isso é claro, faz sentido e vale a pena.ê¢â¬Â
 
 ---
 
-### ê°Å¸Å½Â¨ Visual
+### 🎨 Visual
 
 * Dark base mantido
-* Acentos fortes em 1 cor dominante (azul elêÂ©trico ou violeta)
+* Acentos fortes em 1 cor dominante (azul elétrico ou violeta)
 * Headline com alto contraste
-* CTAs sempre visêÂ­veis (sticky ou repetidos)
+* CTAs sempre visíveis (sticky ou repetidos)
 
 ---
 
-### ê°Å¸Å½Â¥ Motion (bem definido)
+### 🎥 Motion (bem definido)
 
 Entrada
 
-* Slide + fade curto (0.3ê¢â¬â0.4s)
-* TranslateY menor (4ê¢â¬â6px)
-* Stagger rêÂ¡pido
+* Slide + fade curto (0.3–0.4s)
+* TranslateY menor (4–6px)
+* Stagger rápido
 
 Scroll
 
 * Scroll-driven leve
-* SeêÂ§êÂµes empurram a prêÂ³xima (sensaêÂ§êÂ£o de progresso)
+* Seções empurram a próxima (sensação de progresso)
 
 Background
 
-* Quase estêÂ¡tico
+* Quase estático
 * Nada que distraia do CTA
 
-InteraêÂ§êÂ£o
+Interação
 
 * Hover:
 
@@ -921,83 +921,83 @@ InteraêÂ§êÂ£o
 * Click:
 
   * Compress (0.96)
-  * Release rêÂ¡pido
+  * Release rápido
 
 ---
 
-### ê°Å¸âÅ Ritmo
+### 📌 Ritmo
 
-* RêÂ¡pido
-* Pouco espaêÂ§o morto
-* Leitura escaneêÂ¡vel
+* Rápido
+* Pouco espaço morto
+* Leitura escaneável
 
 ---
 
-### ê°Å¸âÂ¢ CTA
+### 📢 CTA
 
 * Direto, mas educado
   Ex:
-  ê¢â¬ÅStart Nowê¢â¬Â
-  ê¢â¬ÅJoin ARCKHê AIê¢â¬Â
+  “Start Nowê¢â¬Â
+  “Join ARCKHê AIê¢â¬Â
 
 ---
 
-### ê°Å¸âÂ¥ Intensidade
+### 🔥 Intensidade
 
 Alta, mas controlada.
 
 ---
 
-## ê°Å¸Å¡Â¨ PRESET 7 ê¢â¬â Sales Aggressive
+## 🚨 PRESET 7 — Sales Aggressive
 
 ### Objetivo
 
 Converter agora.
 Ideal para:
 
-* LanêÂ§amentos
-* êÅ¡ltimas vagas
+* Lançamentos
+* Últimas vagas
 * Ofertas com tempo
-* Campanhas de trêÂ¡fego pago
+* Campanhas de tráfego pago
 
 ---
 
-### ê°Å¸Â§Â  Estado cognitivo ativado
+### 🧠 Estado cognitivo ativado
 
-> ê¢â¬ÅPreciso decidir agora.ê¢â¬Â
+> “Preciso decidir agora.ê¢â¬Â
 
 ---
 
-### ê°Å¸Å½Â¨ Visual
+### 🎨 Visual
 
-* Contraste mêÂ¡ximo
+* Contraste máximo
 * Duas cores dominantes (ex: preto + vermelho / laranja)
 * CTAs grandes, repetidos
-* Elementos piscam atenêÂ§êÂ£o (com moderaêÂ§êÂ£o)
+* Elementos piscam atenção (com moderação)
 
 ---
 
-### ê°Å¸Å½Â¥ Motion (agressivo de verdade)
+### 🎥 Motion (agressivo de verdade)
 
 Entrada
 
 * Scale + snap-in
-* DuraêÂ§êÂ£o curta (0.2ê¢â¬â0.3s)
+* Duração curta (0.2–0.3s)
 * Zero delay
 
 Scroll
 
-* Scroll trava seêÂ§êÂµes
+* Scroll trava seções
 * Snap scrolling
-* Elementos ê¢â¬Åativamê¢â¬Â agressivamente
+* Elementos “ativamê¢â¬Â agressivamente
 
 Background
 
 * Pulsos leves
 * Luz radial no CTA
-* Gradiente dinêÂ¢mico curto
+* Gradiente dinâmico curto
 
-InteraêÂ§êÂ£o
+Interação
 
 * Hover:
 
@@ -1010,145 +1010,145 @@ InteraêÂ§êÂ£o
 
 ---
 
-### ê°Å¸âÅ Ritmo
+### 📌 Ritmo
 
-* Muito rêÂ¡pido
+* Muito rápido
 * Pouca leitura
 * Muito direcionamento visual
 
 ---
 
-### ê°Å¸âÂ¢ CTA
+### 📢 CTA
 
 * Imperativo
   Ex:
-  ê¢â¬ÅEnroll Nowê¢â¬Â
-  ê¢â¬ÅSecure Your Spotê¢â¬Â
-  ê¢â¬ÅJoin Todayê¢â¬Â
+  “Enroll Nowê¢â¬Â
+  “Secure Your Spotê¢â¬Â
+  “Join Todayê¢â¬Â
 
 ---
 
-### ê°Å¸âÂ¥ Intensidade
+### 🔥 Intensidade
 
 Muito alta (uso pontual).
 
 ---
 
-## ê°Å¸Â§Â  COMPARAêâ¡êÆO RêÂPIDA
+## 🧠 COMPARAÇÃO RÁPIDA
 
-| Preset           | Tipo        | EmoêÂ§êÂ£o    | Uso ideal             |
+| Preset           | Tipo        | Emoção    | Uso ideal             |
 | ---------------- | ----------- | --------- | --------------------- |
-| Sales Focused    | Forte       | ConfianêÂ§a | ConversêÂ£o principal   |
-| Sales Aggressive | Muito forte | UrgêÂªncia  | LanêÂ§amento / escassez |
+| Sales Focused    | Forte       | Confiança | Conversão principal   |
+| Sales Aggressive | Muito forte | Urgência  | Lançamento / escassez |
 
 ---
 
 ## FRASE IMPORTANTE (guarde isso)
 
-> **Venda nêÂ£o êÂ© estêÂ©tica.
-> êâ° manipulaêÂ§êÂ£o consciente de ritmo, contraste e atenêÂ§êÂ£o.**
+> **Venda não é estética.
+> É manipulação consciente de ritmo, contraste e atenção.**
 
 -
 
-Aqui estêÂ£o os melhores sites, repositêÂ³rios e recursos para aprender e aplicar movimentos (animations) em sites, desde fundamentos com CSS atêÂ© bibliotecas avanêÂ§adas como GSAP e Framer Motion ê¢â¬â com descriêÂ§êÂµes do que cada um oferece ê°Å¸ââ¡
+Aqui estão os melhores sites, repositórios e recursos para aprender e aplicar movimentos (animations) em sites, desde fundamentos com CSS até bibliotecas avançadas como GSAP e Framer Motion — com descrições do que cada um oferece 👇
 
 ---
 
-## ê°Å¸ÅÂ 1. FreeFrontend ê¢â¬â exemplos prêÂ¡ticos de animaêÂ§êÂµes CSS e JS
+## ê°Å¸ÅÂ 1. FreeFrontend — exemplos práticos de animações CSS e JS
 
-ê°Å¸âÂ¹ 54 CSS Scroll Effects ê¢â¬â FreeFrontend
-Uma coleêÂ§êÂ£o de efeitos de scroll com cêÂ³digo e demos (masks, 3D, sticky, reveal, parallax). ([FreeFrontend][1])
-ê°Å¸ââ° Excelente para ver exemplos que funcionam *sem frameworks* ou como inspiraêÂ§êÂ£o visual.
+🔹 54 CSS Scroll Effects — FreeFrontend
+Uma coleção de efeitos de scroll com código e demos (masks, 3D, sticky, reveal, parallax). ([FreeFrontend][1])
+👉 Excelente para ver exemplos que funcionam *sem frameworks* ou como inspiração visual.
 
-ê°Å¸âÂ¹ 249 GSAP.js Examples ê¢â¬â FreeFrontend
-Banco com quase 250 exemplos de animaêÂ§êÂµes usando GSAP (timelines, stagger, scroll effects). ([FreeFrontend][2])
-ê°Å¸ââ° Ideal se vocêÂª quiser aprender animaêÂ§êÂµes complexas com cêÂ³digo pronto.
+🔹 249 GSAP.js Examples — FreeFrontend
+Banco com quase 250 exemplos de animações usando GSAP (timelines, stagger, scroll effects). ([FreeFrontend][2])
+👉 Ideal se você quiser aprender animações complexas com código pronto.
 
 ---
 
-## ê°Å¸âÅ¡ 2. DocumentaêÂ§êÂ£o oficial e guias
+## 📚 2. Documentação oficial e guias
 
-### ê°Å¸Â§Â  CSS nativo (sem libs)
+### 🧠 CSS nativo (sem libs)
 
-ê¢ÅÂ¨ CSS Scroll-driven Animations ê¢â¬â MDN Web Docs
-Guia oficial para animaêÂ§êÂµes baseadas em scroll com CSS puro. ([MDN Web Docs][3])
-ê°Å¸ââ° êâtimo para aprender o que dêÂ¡ para fazer *sem JS ou libs externas*.
+✨ CSS Scroll-driven Animations — MDN Web Docs
+Guia oficial para animações baseadas em scroll com CSS puro. ([MDN Web Docs][3])
+👉 Ótimo para aprender o que dá para fazer *sem JS ou libs externas*.
 
-ê°Å¸âÅ CSS animation on scroll (GeeksforGeeks)
+📜 CSS animation on scroll (GeeksforGeeks)
 Tutorial passo a passo com exemplos simples para animar durante o scroll. ([GeeksforGeeks][4])
-ê°Å¸ââ° Bom para comeêÂ§ar se vocêÂª jêÂ¡ sabe HTML/CSS.
+👉 Bom para começar se você já sabe HTML/CSS.
 
 ---
 
-## ê°Å¸âÂ¡ 3. Bibliotecas e ferramentas profissionais
+## 💡 3. Bibliotecas e ferramentas profissionais
 
-### ê°Å¸Å¸Â¢ GSAP (GreenSock Animation Platform)
+### 🟢 GSAP (GreenSock Animation Platform)
 
 ê°Å¸ÅÂ GSAP Docs & Getting Started
-Guia oficial para comeêÂ§ar a animar com GSAP, uma das bibliotecas mais utilizadas em produêÂ§êÂ£o. ([GSAP][5])
-ê°Å¸ââ° Perfeito para animaêÂ§êÂµes complexas, sequêÂªncias e scroll interactions.
+Guia oficial para começar a animar com GSAP, uma das bibliotecas mais utilizadas em produção. ([GSAP][5])
+👉 Perfeito para animações complexas, sequências e scroll interactions.
 
-ê°Å¸âÂ Exemplos e cursos (como GreenSock101 e vêÂ­deos do YouTube) tambêÂ©m estêÂ£o disponêÂ­veis com demonstraêÂ§êÂµes de uso em projetos reais. ([Class Central][6])
-
----
-
-### ê°Å¸âÂ· Framer Motion
-
-ê°Å¸âÅ Biblioteca de animaêÂ§êÂ£o para React moderna (foco em componentes e gestos). ([Motion][7])
-ê°Å¸ââ° Excelente para interfaces interativas em SPA/React, com fêÂ¡cil integraêÂ§êÂ£o e controles de estado.
+ê°Å¸âÂ Exemplos e cursos (como GreenSock101 e vídeos do YouTube) também estão disponíveis com demonstrações de uso em projetos reais. ([Class Central][6])
 
 ---
 
-## ê°Å¸âºÂ ê¯Â¸Â 4. Outras ferramentas êÂºteis
+### 🔷 Framer Motion
 
-### ê°Å¸Å½Â¨ Lottie Animation
-
-Recurso para animaêÂ§êÂµes vetoriais leves (JSON) que podem rodar em webpages ou apps. ([FreeCodeCamp][8])
-ê°Å¸ââ° Ideal para êÂ­cones animados, microinteractions e elementos emocionais.
+📌 Biblioteca de animação para React moderna (foco em componentes e gestos). ([Motion][7])
+👉 Excelente para interfaces interativas em SPA/React, com fácil integração e controles de estado.
 
 ---
 
-## ê°Å¸âÂ¦ 5. RepositêÂ³rios e exemplos prêÂ¡ticos
+## ê°Å¸âºÂ ê¯Â¸Â 4. Outras ferramentas úteis
 
-ê°Å¸âÂ¹ GitHub ê¢â¬â Web Animation Demos (GSAP, Anime.js, Framer Motion)
+### 🎨 Lottie Animation
+
+Recurso para animações vetoriais leves (JSON) que podem rodar em webpages ou apps. ([FreeCodeCamp][8])
+👉 Ideal para ícones animados, microinteractions e elementos emocionais.
+
+---
+
+## 📦 5. Repositórios e exemplos práticos
+
+🔹 GitHub — Web Animation Demos (GSAP, Anime.js, Framer Motion)
 Exemplos para clonar, estudar e adaptar. ([GitHub][9])
-ê°Å¸ââ° êÅ¡til para ver o cêÂ³digo funcionando em projetos reais.
+👉 Útil para ver o código funcionando em projetos reais.
 
 ---
 
-## ê°Å¸âÅ Como comeêÂ§ar em etapas
+## 📌 Como começar em etapas
 
 Iniciante (sem JS)
 
 1. Aprenda CSS animations (`@keyframes`, transition, scroll-driven)
-   ê¢â â MDN Web Docs e ForFrontend exemplos. ([MDN Web Docs][3])
+   → MDN Web Docs e ForFrontend exemplos. ([MDN Web Docs][3])
 
-IntermediêÂ¡rio
+Intermediário
 2. Combine CSS com JavaScript para scroll animations
-ê¢â â Tutoriais Tuts+ e GeeksforGeeks. ([Web Design Envato Tuts+][10])
+→ Tutoriais Tuts+ e GeeksforGeeks. ([Web Design Envato Tuts+][10])
 
-AvanêÂ§ado
-3. Aprenda GSAP para sequêÂªncias e controle fino
-ê¢â â GSAP official docs + FreeFrontend examples. ([GSAP][5])
+Avançado
+3. Aprenda GSAP para sequências e controle fino
+→ GSAP official docs + FreeFrontend examples. ([GSAP][5])
 
 React
 4. Use Framer Motion em interfaces interativas
-ê¢â â Docs oficiais + exemplos. ([Motion][7])
+→ Docs oficiais + exemplos. ([Motion][7])
 
 ---
 
-## ê°Å¸âÅ ConclusêÂ£o
+## 📌 Conclusão
 
-Se seu objetivo êÂ© aplicar movimentos em sites profissionais, comece por:
+Se seu objetivo é aplicar movimentos em sites profissionais, comece por:
 
-ê¢Åâê¯Â¸Â CSS scroll animations para efeitos leves e performêÂ¡ticos
-ê¢Åâê¯Â¸Â GSAP para controle absoluto e interaêÂ§êÂµes complexas
+ê¢Åâê¯Â¸Â CSS scroll animations para efeitos leves e performáticos
+ê¢Åâê¯Â¸Â GSAP para controle absoluto e interações complexas
 ê¢Åâê¯Â¸Â Framer Motion se estiver usando React
-ê¢Åâê¯Â¸Â Lottie para êÂ­cones animados e microinteractions
+ê¢Åâê¯Â¸Â Lottie para ícones animados e microinteractions
 
 ---
 
-Quer que eu monte uma lista de cursos e vêÂ­deos especêÂ­ficos para cada tecnologia (GSAP, CSS, Framer)?
+Quer que eu monte uma lista de cursos e vídeos específicos para cada tecnologia (GSAP, CSS, Framer)?
 
 [1]: https://freefrontend.com/css-scroll-effects/?utm_source=chatgpt.com "54 CSS Scroll Effects - Free Frontend"
 [2]: https://freefrontend.com/gsap-js/?utm_source=chatgpt.com "249 GSAP.js Examples - Free Frontend"
@@ -1158,7 +1158,7 @@ Quer que eu monte uma lista de cursos e vêÂ­deos especêÂ­ficos para ca
 [6]:
 
 https://www.classcentral.com/report/best-gsap-courses/?utm_source=chatgpt.com "Revolutionizing Web Animation: Best Ways to Learn GSAP in 2026"
-[7]: https://motion.dev/?utm_source=chatgpt.com "Framer - Motion ê¢â¬â JavaScript & React animation library"
+[7]: https://motion.dev/?utm_source=chatgpt.com "Framer - Motion — JavaScript & React animation library"
 [8]: https://www.freecodecamp.org/news/powerful-motion-graphics-frameworks-for-developers/?utm_source=chatgpt.com "Powerful Motion Graphics Frameworks for Developers"
 [9]: https://github.com/tinux-labs/web-animations?utm_source=chatgpt.com "GitHub - tinux-labs/web-animations: Interactive examples using GSAP ..."
 [10]: https://webdesign.tutsplus.com/animate-on-scroll-with-javascript--cms-36671t?utm_source=chatgpt.com "How to animate on scroll with vanilla JavaScript - Envato Tuts+"

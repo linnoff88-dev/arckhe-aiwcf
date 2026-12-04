@@ -1,97 +1,97 @@
-Dia 1 ê¢â¬â Check-in: Vamos Montar Sua Base! ê°Å¸Å½Â¯
+Dia 1 – Check-in: Vamos Montar Sua Base! 🎯
 
 Bem-vindos ao Dia 1 do nosso Sprint de 7 Dias!
-Hoje êÂ© totalmente focado em preparar sua base para que vocêÂª esteja pronto para construir. Este êÂ© o dia mais importante, pois define o tom de toda a semana.
+Hoje é totalmente focado em preparar sua base para que você esteja pronto para construir. Este é o dia mais importante, pois define o tom de toda a semana.
 
-### Sua MissêÂ£o do Dia 1:
+### Sua Missão do Dia 1:
 
-1. Assista ao MêÂ³dulo 1: Site Demo de Uma PêÂ¡gina
+1. Assista ao Módulo 1: Site Demo de Uma Página
 
-* Mergulhe nos conceitos principais com estas seêÂ§êÂµes objetivas:
+* Mergulhe nos conceitos principais com estas seções objetivas:
 
-> 1.1 ê¢â¬â Entendendo o Vibecoding
-> 1.2 ê¢â¬â A fêÂ³rmula do ê¢â¬ÅSite com Um Promptê¢â¬Â
-> 1.3 ê¢â¬â Construindo o site no Firebase Studio
+> 1.1 — Entendendo o Vibecoding
+> 1.2 — A fórmula do ê¢â¬ÅSite com Um Promptê¢â¬Â
+> 1.3 — Construindo o site no Firebase Studio
 
 2. Configure suas contas:
-Garanta que vocêÂª tenha acesso a todas as ferramentas de IA que usaremos ao longo do sprint.
+Garanta que você tenha acesso a todas as ferramentas de IA que usaremos ao longo do sprint.
 
 3. Escolha seu projeto:
-Decida qual site vocêÂª vai construir ê¢â¬â pode ser uma vitrine de produto, portfêÂ³lio ou site de marca.
+Decida qual site você vai construir — pode ser uma vitrine de produto, portfólio ou site de marca.
 
 ### Check-in:
 
 Responda a este post com:
-ê¢â¬Â¢ ê¢Åâ¦ ê¢â¬ÅMêÂ³dulo 1 concluêÂ­do!ê¢â¬Â
-ê¢â¬Â¢ Uma frase descrevendo o site que vocêÂª pretende construir
+• ✅ ê¢â¬ÅMódulo 1 concluído!ê¢â¬Â
+• Uma frase descrevendo o site que você pretende construir
 
 
-Na primeira semana do curso, vocêÂª aprende um novo mêÂ©todo de criaêÂ§êÂ£o de sites chamado vibe coding, em que, em vez de programar, vocêÂª descreve o clima, o estilo e a intenêÂ§êÂ£o do site, e a IA faz o trabalho têÂ©cnico. O objetivo do Dia 1 êÂ© criar um site profissional de uma pêÂ¡gina a partir de um êÂºnico prompt, sem necessidade de experiêÂªncia têÂ©cnica.
+Na primeira semana do curso, você aprende um novo método de criação de sites chamado vibe coding, em que, em vez de programar, você descreve o clima, o estilo e a intenção do site, e a IA faz o trabalho técnico. O objetivo do Dia 1 é criar um site profissional de uma página a partir de um único prompt, sem necessidade de experiência técnica.
 
-O foco estêÂ¡ em aprender a formular um prompt bem estruturado que descreva layout, espaêÂ§amento, hierarquia, tipografia e atmosfera visual. Esse prompt êÂ© usado no Firebase Studio, que gera automaticamente a estrutura em HTML e CSS. A partir disso, o site êÂ© refinado com ajustes de UX, identidade visual, cores, tipografia, textos e imagens gerados por IA.
+O foco está em aprender a formular um prompt bem estruturado que descreva layout, espaçamento, hierarquia, tipografia e atmosfera visual. Esse prompt é usado no Firebase Studio, que gera automaticamente a estrutura em HTML e CSS. A partir disso, o site é refinado com ajustes de UX, identidade visual, cores, tipografia, textos e imagens gerados por IA.
 
-O processo segue trêÂªs passos principais: definir as vibes ê¢â â escrever um prompt claro ê¢â â deixar a IA construir e depois refinar e aplicar a marca. Esse êÂ© apresentado como o novo paradigma da criaêÂ§êÂ£o de sites, mais criativo, rêÂ¡pido e acessêÂ­vel.
+O processo segue três passos principais: definir as vibes → escrever um prompt claro → deixar a IA construir e depois refinar e aplicar a marca. Esse é apresentado como o novo paradigma da criação de sites, mais criativo, rápido e acessível.
 
 ========
 
-### 1. IntroduêÂ§êÂ£o ao curso e êÂ  nova forma de criar sites
+### 1. Introdução ao curso e à nova forma de criar sites
 
-Apresenta a proposta do curso e a ideia de que estamos entrando em uma nova era da criaêÂ§êÂ£o web, onde a IA assume o trabalho têÂ©cnico e o criador foca na visêÂ£o criativa.
+Apresenta a proposta do curso e a ideia de que estamos entrando em uma nova era da criação web, onde a IA assume o trabalho técnico e o criador foca na visão criativa.
 
 ---
 
-### 2. Vibe Coding (ProgramaêÂ§êÂ£o por ê¢â¬Åvibesê¢â¬Â)
+### 2. Vibe Coding (Programação por ê¢â¬Åvibesê¢â¬Â)
 
-êâ° um mêÂ©todo em que vocêÂª nêÂ£o escreve cêÂ³digo, mas descreve em linguagem natural o clima do site: estilo, energia, estêÂ©tica, organizaêÂ§êÂ£o e sensaêÂ§êÂ£o desejada. A IA interpreta essas descriêÂ§êÂµes e constrêÂ³i o site.
+É um método em que você não escreve código, mas descreve em linguagem natural o clima do site: estilo, energia, estética, organização e sensação desejada. A IA interpreta essas descrições e constrói o site.
 
 ---
 
 ### 3. Objetivo da Semana 1
 
-Criar, ainda no primeiro dia, um site profissional de uma pêÂ¡gina, totalmente funcional, gerado a partir de um êÂºnico prompt. O foco êÂ© velocidade, clareza e qualidade visual.
+Criar, ainda no primeiro dia, um site profissional de uma página, totalmente funcional, gerado a partir de um único prompt. O foco é velocidade, clareza e qualidade visual.
 
 ---
 
-### 4. MudanêÂ§a de mentalidade: de programar para direcionar
+### 4. Mudança de mentalidade: de programar para direcionar
 
-Em vez de construir o site linha por linha, vocêÂª atua como um diretor criativo, dizendo êÂ  IA o que fazer. A IA cuida de HTML, CSS e estrutura têÂ©cnica, enquanto vocêÂª define a intenêÂ§êÂ£o do design.
+Em vez de construir o site linha por linha, você atua como um diretor criativo, dizendo à IA o que fazer. A IA cuida de HTML, CSS e estrutura técnica, enquanto você define a intenção do design.
 
 ---
 
-### 5. DescriêÂ§êÂ£o de design em linguagem natural
+### 5. Descrição de design em linguagem natural
 
 Ensina como explicar para a IA elementos como:
 
-* EspaêÂ§amento
+* Espaçamento
 * Hierarquia visual
 * Tipografia
 * Mood/atmosfera
 * Estrutura do layout
 
-Quanto mais claro e especêÂ­fico o comando, melhor o resultado.
+Quanto mais claro e específico o comando, melhor o resultado.
 
 ---
 
-### 6. FêÂ³rmula do ê¢â¬ÅOne Prompt Websiteê¢â¬Â
+### 6. Fórmula do ê¢â¬ÅOne Prompt Websiteê¢â¬Â
 
-êâ° a têÂ©cnica de criar um prompt êÂºnico e bem estruturado que serve como o blueprint completo do site. A qualidade do site final depende diretamente da qualidade desse prompt.
+É a técnica de criar um prompt único e bem estruturado que serve como o blueprint completo do site. A qualidade do site final depende diretamente da qualidade desse prompt.
 
 ---
 
 ### 7. Uso do Firebase Studio
 
-O prompt êÂ© inserido no Firebase Studio, que gera automaticamente a estrutura base do site (HTML e CSS) em segundos, jêÂ¡ com layout responsivo.
+O prompt é inserido no Firebase Studio, que gera automaticamente a estrutura base do site (HTML e CSS) em segundos, já com layout responsivo.
 
 ---
 
-### 8. Refinamento do layout e da experiêÂªncia do usuêÂ¡rio
+### 8. Refinamento do layout e da experiência do usuário
 
-ApêÂ³s a geraêÂ§êÂ£o inicial, o site êÂ© ajustado para melhorar:
+Após a geração inicial, o site é ajustado para melhorar:
 
-* EspaêÂ§amento
+* Espaçamento
 * Hierarquia visual
-* Clareza das informaêÂ§êÂµes
-* SensaêÂ§êÂ£o de profissionalismo e intenêÂ§êÂ£o no design
+* Clareza das informações
+* Sensação de profissionalismo e intenção no design
 
 ---
 
@@ -105,62 +105,62 @@ Nesta etapa, o site recebe:
 * Hero section
 * Mensagem principal
 
-A IA tambêÂ©m auxilia na geraêÂ§êÂ£o de textos e imagens.
+A IA também auxilia na geração de textos e imagens.
 
 ---
 
-### 10. ImportêÂ¢ncia da especificidade no prompt
+### 10. Importância da especificidade no prompt
 
-Quanto mais detalhadas forem as instruêÂ§êÂµes (ex.: estilo ê¢â¬Åneon glassmorphismê¢â¬Â, layout moderno, informaêÂ§êÂµes bem posicionadas), menor a chance de inconsistêÂªncias e melhor o resultado final.
+Quanto mais detalhadas forem as instruções (ex.: estilo ê¢â¬Åneon glassmorphismê¢â¬Â, layout moderno, informações bem posicionadas), menor a chance de inconsistências e melhor o resultado final.
 
 ---
 
-### 11. Processo final da criaêÂ§êÂ£o web com IA
+### 11. Processo final da criação web com IA
 
-O mêÂ©todo completo segue esta sequêÂªncia:
-Definir as vibes ê¢â â escrever um prompt claro ê¢â â deixar a IA construir ê¢â â refinar ê¢â â aplicar branding
+O método completo segue esta sequência:
+Definir as vibes → escrever um prompt claro → deixar a IA construir → refinar → aplicar branding
 
-Esse processo representa a nova geraêÂ§êÂ£o da criaêÂ§êÂ£o de sites, mais rêÂ¡pida, acessêÂ­vel e criativa.
+Esse processo representa a nova geração da criação de sites, mais rápida, acessível e criativa.
 
 ======
 
 ## Resumo das 3 Etapas do Vibe Coding
 
-### Etapa 1 ê¢â¬â Conceito e mentalidade (Vibe Coding)
+### Etapa 1 — Conceito e mentalidade (Vibe Coding)
 
-Nesta fase, o foco êÂ© mudar a forma tradicional de criar sites. Em vez de escrever cêÂ³digo, vocêÂª passa a descrever a intenêÂ§êÂ£o do design: clima, estilo, hierarquia, espaêÂ§amento e experiêÂªncia. O objetivo êÂ© criar um site profissional de uma pêÂ¡gina a partir de um êÂºnico prompt, atuando como diretor criativo enquanto a IA cuida da parte têÂ©cnica.
-
----
-
-### Etapa 2 ê¢â¬â EstruturaêÂ§êÂ£o do Prompt êÅ¡nico
-
-Aqui entra a fêÂ³rmula do ê¢â¬ÅOne Prompt Websiteê¢â¬Â, onde todo o site êÂ© definido em um êÂºnico prompt bem organizado. Essa etapa tem trêÂªs pilares:
-
-* Estrutura da pêÂ¡gina (header, hero, sobre, serviêÂ§os, CTA e footer)
-* Branding e identidade visual (tipografia, cores, materiais, animaêÂ§êÂµes e comportamento mobile)
-* ConteêÂºdo detalhado por seêÂ§êÂ£o (textos exatos, layout dos elementos e estilo visual)
-
-Quanto mais clara e especêÂ­fica for essa estrutura, mais consistente, premium e intencional serêÂ¡ o site gerado pela IA.
+Nesta fase, o foco é mudar a forma tradicional de criar sites. Em vez de escrever código, você passa a descrever a intenção do design: clima, estilo, hierarquia, espaçamento e experiência. O objetivo é criar um site profissional de uma página a partir de um único prompt, atuando como diretor criativo enquanto a IA cuida da parte técnica.
 
 ---
 
-### Etapa 3 ê¢â¬â ExecuêÂ§êÂ£o, refinamento e publicaêÂ§êÂ£o no Firebase Studio
+### Etapa 2 — Estruturação do Prompt Único
 
-Na êÂºltima etapa, o prompt êÂ© executado no Firebase Studio, que converte as instruêÂ§êÂµes em cêÂ³digo real (HTML e CSS). O site jêÂ¡ nasce funcional e pode ser facilmente refinado com ajustes visuais, alteraêÂ§êÂµes de texto, animaêÂ§êÂµes e layout usando prompts, seleêÂ§êÂ£o direta de elementos ou anotaêÂ§êÂµes na pêÂ¡gina.
-AlêÂ©m disso, êÂ© possêÂ­vel editar o cêÂ³digo, integrar com GitHub e publicar o site diretamente ou em outra plataforma.
+Aqui entra a fórmula do ê¢â¬ÅOne Prompt Websiteê¢â¬Â, onde todo o site é definido em um único prompt bem organizado. Essa etapa tem três pilares:
+
+* Estrutura da página (header, hero, sobre, serviços, CTA e footer)
+* Branding e identidade visual (tipografia, cores, materiais, animações e comportamento mobile)
+* Conteúdo detalhado por seção (textos exatos, layout dos elementos e estilo visual)
+
+Quanto mais clara e específica for essa estrutura, mais consistente, premium e intencional será o site gerado pela IA.
 
 ---
 
-### VisêÂ£o geral
+### Etapa 3 — Execução, refinamento e publicação no Firebase Studio
+
+Na última etapa, o prompt é executado no Firebase Studio, que converte as instruções em código real (HTML e CSS). O site já nasce funcional e pode ser facilmente refinado com ajustes visuais, alterações de texto, animações e layout usando prompts, seleção direta de elementos ou anotações na página.
+Além disso, é possível editar o código, integrar com GitHub e publicar o site diretamente ou em outra plataforma.
+
+---
+
+### Visão geral
 
 O processo completo segue este fluxo:
-definir as vibes ê¢â â estruturar um prompt claro ê¢â â gerar, refinar e publicar o site
+definir as vibes → estruturar um prompt claro → gerar, refinar e publicar o site
 
-Esse mêÂ©todo permite criar sites modernos, profissionais e prontos para produêÂ§êÂ£o de forma rêÂ¡pida, criativa e acessêÂ­vel, representando a essêÂªncia do vibe coding.
+Esse método permite criar sites modernos, profissionais e prontos para produção de forma rápida, criativa e acessível, representando a essência do vibe coding.
 
 =============
 
-1.2/5 - A FêÂ³rmula do Site de Um êÅ¡nico Ponto de Interesse
+1.2/5 - A Fórmula do Site de Um Único Ponto de Interesse
 
 - Structure of a successful one-prompt website 
 - How to describe layout, spacing, typography, and visuals 
@@ -169,229 +169,229 @@ Esse mêÂ©todo permite criar sites modernos, profissionais e prontos para pr
 
 Full prompt example
 
-O conteêÂºdo apresenta a fêÂ³rmula do site com um êÂºnico prompt, um mêÂ©todo para criar um site completo e premium sem escrever cêÂ³digo, apenas descrevendo estrutura, identidade visual e conteêÂºdo de forma clara para a IA. A qualidade do site depende diretamente da clareza e organizaêÂ§êÂ£o desse prompt.
+O conteúdo apresenta a fórmula do site com um único prompt, um método para criar um site completo e premium sem escrever código, apenas descrevendo estrutura, identidade visual e conteúdo de forma clara para a IA. A qualidade do site depende diretamente da clareza e organização desse prompt.
 
-A fêÂ³rmula êÂ© dividida em trêÂªs etapas principais:
+A fórmula é dividida em três etapas principais:
 
-1. Estrutura da pêÂ¡gina
-   Define um esqueleto claro para o site, geralmente com seis seêÂ§êÂµes: header, hero, sobre, serviêÂ§os, chamada para aêÂ§êÂ£o e rodapêÂ©. Essa estrutura funciona como um mapa, orientando a IA sobre o que criar, em que ordem e com qual objetivo, garantindo fluidez e conversêÂ£o.
+1. Estrutura da página
+   Define um esqueleto claro para o site, geralmente com seis seções: header, hero, sobre, serviços, chamada para ação e rodapé. Essa estrutura funciona como um mapa, orientando a IA sobre o que criar, em que ordem e com qual objetivo, garantindo fluidez e conversão.
 
 2. Branding e identidade visual
-   Aqui sêÂ£o descritos tipografia, cores, formas, materiais, animaêÂ§êÂµes, comportamento em mobile e padrêÂµes de qualidade. Esses detalhes evitam resultados genêÂ©ricos e garantem um design consistente, premium e alinhado êÂ  marca em todo o site.
+   Aqui são descritos tipografia, cores, formas, materiais, animações, comportamento em mobile e padrões de qualidade. Esses detalhes evitam resultados genéricos e garantem um design consistente, premium e alinhado à marca em todo o site.
 
-3. ConteêÂºdo detalhado por seêÂ§êÂ£o
-   Cada seêÂ§êÂ£o deve ser claramente rotulada e conter trêÂªs tipos de instruêÂ§êÂµes:
+3. Conteúdo detalhado por seção
+   Cada seção deve ser claramente rotulada e conter três tipos de instruções:
 
-   * ConteêÂºdo textual (têÂ­tulos, subtêÂ­tulos, CTAs, textos exatos)
-   * Elementos de interface (layout, botêÂµes, grids, cards)
-   * Estilo visual e motion (efeitos, fundos, animaêÂ§êÂµes, estêÂ©tica)
+   * Conteúdo textual (títulos, subtítulos, CTAs, textos exatos)
+   * Elementos de interface (layout, botões, grids, cards)
+   * Estilo visual e motion (efeitos, fundos, animações, estética)
 
-O uso de referêÂªncias visuais reais (como estilos da Apple ou macOS) ajuda a IA a compreender melhor o resultado desejado, reduzindo aleatoriedade e aumentando a precisêÂ£o.
+O uso de referências visuais reais (como estilos da Apple ou macOS) ajuda a IA a compreender melhor o resultado desejado, reduzindo aleatoriedade e aumentando a precisão.
 
-Ao aplicar esse mêÂ©todo de forma consistente em todas as seêÂ§êÂµes, a IA consegue gerar um site coeso, profissional, visualmente refinado e fiel êÂ  identidade da marca. Esse processo êÂ© a base do vibe coding, que depois êÂ© executado no Firebase Studio para gerar o site automaticamente.
+Ao aplicar esse método de forma consistente em todas as seções, a IA consegue gerar um site coeso, profissional, visualmente refinado e fiel à identidade da marca. Esse processo é a base do vibe coding, que depois é executado no Firebase Studio para gerar o site automaticamente.
 
-### 1. FêÂ³rmula do site com um êÂºnico prompt
+### 1. Fórmula do site com um único prompt
 
-êâ° um framework que permite gerar um site completo e premium usando apenas um prompt bem estruturado. Em vez de programar ou montar um design system manualmente, vocêÂª descreve tudo de forma clara para a IA.
-
----
-
-### 2. MudanêÂ§a de abordagem: de cêÂ³digo para descriêÂ§êÂ£o
-
-O foco deixa de ser escrever cêÂ³digo e passa a ser comunicar intenêÂ§êÂ£o. VocêÂª descreve estrutura, branding e conteêÂºdo em linguagem natural, e a IA transforma isso em um site funcional e profissional.
+É um framework que permite gerar um site completo e premium usando apenas um prompt bem estruturado. Em vez de programar ou montar um design system manualmente, você descreve tudo de forma clara para a IA.
 
 ---
 
-### 3. ImportêÂ¢ncia da clareza e da estrutura no prompt
+### 2. Mudança de abordagem: de código para descrição
 
-Todo o sistema funciona com base em clareza, organizaêÂ§êÂ£o e linguagem visual. Quanto mais bem estruturado o prompt, mais intencional, coeso e sofisticado serêÂ¡ o resultado final.
+O foco deixa de ser escrever código e passa a ser comunicar intenção. Você descreve estrutura, branding e conteúdo em linguagem natural, e a IA transforma isso em um site funcional e profissional.
 
 ---
 
-### 4. TrêÂªs partes essenciais do prompt
+### 3. Importância da clareza e da estrutura no prompt
 
-O prompt êÂºnico êÂ© composto por trêÂªs blocos principais:
+Todo o sistema funciona com base em clareza, organização e linguagem visual. Quanto mais bem estruturado o prompt, mais intencional, coeso e sofisticado será o resultado final.
 
-* Estrutura da pêÂ¡gina
+---
+
+### 4. Três partes essenciais do prompt
+
+O prompt único é composto por três blocos principais:
+
+* Estrutura da página
 * Diretrizes de branding
-* Detalhes de conteêÂºdo
+* Detalhes de conteúdo
 
 Esses blocos, combinados, servem como o blueprint completo do site.
 
 ---
 
-### 5. Estrutura da pêÂ¡gina (esqueleto do site)
+### 5. Estrutura da página (esqueleto do site)
 
-Define as seêÂ§êÂµes que o site terêÂ¡ e a ordem em que aparecem. Um modelo universal inclui:
+Define as seções que o site terá e a ordem em que aparecem. Um modelo universal inclui:
 
 * Header
 * Hero
 * Sobre
-* ServiêÂ§os
+* Serviços
 * Call to Action (CTA)
 * Footer
 
-Essa estrutura cria um fluxo natural: apresentaêÂ§êÂ£o ê¢â â credibilidade ê¢â â oferta ê¢â â conversêÂ£o.
+Essa estrutura cria um fluxo natural: apresentação → credibilidade → oferta → conversão.
 
 ---
 
-### 6. FunêÂ§êÂ£o da estrutura para a IA
+### 6. Função da estrutura para a IA
 
-A estrutura funciona como um mapa. Ela diz êÂ  IA quantas seêÂ§êÂµes criar, qual o objetivo de cada uma e como guiar a atenêÂ§êÂ£o do usuêÂ¡rio ao rolar a pêÂ¡gina.
+A estrutura funciona como um mapa. Ela diz à IA quantas seções criar, qual o objetivo de cada uma e como guiar a atenção do usuário ao rolar a página.
 
 ---
 
 ### 7. Branding e identidade visual
 
-Nesta etapa, vocêÂª descreve como o site deve parecer e ê¢â¬Åsentirê¢â¬Â. Inclui:
+Nesta etapa, você descreve como o site deve parecer e ê¢â¬Åsentirê¢â¬Â. Inclui:
 
 * Tipografia
 * Paleta de cores
 * Formas e cantos
 * Materiais (ex.: glassmorphism, blur)
 
-Sem isso, os sites gerados tendem a parecer genêÂ©ricos.
+Sem isso, os sites gerados tendem a parecer genéricos.
 
 ---
 
-### 8. Movimento e animaêÂ§êÂµes (motion design)
+### 8. Movimento e animações (motion design)
 
-VocêÂª define a ê¢â¬Åpersonalidadeê¢â¬Â do movimento do site, como:
+Você define a ê¢â¬Åpersonalidadeê¢â¬Â do movimento do site, como:
 
-* AnimaêÂ§êÂµes suaves
+* Animações suaves
 * Curvas ease-out
 * Parallax sutil
 * Elementos surgindo de forma elegante
 
-Isso traz sofisticaêÂ§êÂ£o e sensaêÂ§êÂ£o premium.
+Isso traz sofisticação e sensação premium.
 
 ---
 
-### 9. ExperiêÂªncia mobile e padrêÂ£o de qualidade
+### 9. Experiência mobile e padrão de qualidade
 
-O prompt tambêÂ©m deve indicar que o site precisa se comportar como um app mobile moderno, com imagens em largura total, êÂ¡reas de toque grandes e alta qualidade visual.
-
----
-
-### 10. ConteêÂºdo detalhado por seêÂ§êÂ£o
-
-Cada seêÂ§êÂ£o do site deve ser claramente separada e descrita, evitando que a IA misture partes ou omita informaêÂ§êÂµes importantes.
+O prompt também deve indicar que o site precisa se comportar como um app mobile moderno, com imagens em largura total, áreas de toque grandes e alta qualidade visual.
 
 ---
 
-### 11. TrêÂªs tipos de instruêÂ§êÂµes por seêÂ§êÂ£o
+### 10. Conteúdo detalhado por seção
 
-Para cada seêÂ§êÂ£o, vocêÂª fornece:
+Cada seção do site deve ser claramente separada e descrita, evitando que a IA misture partes ou omita informações importantes.
 
-a) ConteêÂºdo textual (content inputs)
-Textos exatos: têÂ­tulos, subtêÂ­tulos, CTAs, bios, links, etc.
+---
+
+### 11. Três tipos de instruções por seção
+
+Para cada seção, você fornece:
+
+a) Conteúdo textual (content inputs)
+Textos exatos: títulos, subtítulos, CTAs, bios, links, etc.
 Evita que a IA invente mensagens.
 
 b) Elementos de interface (content elements)
-Define o layout e a organizaêÂ§êÂ£o visual, como grids, cards, botêÂµes e navegaêÂ§êÂ£o.
+Define o layout e a organização visual, como grids, cards, botões e navegação.
 
 c) Estilo visual e motion
-Define estêÂ©tica, efeitos, fundos, tipografia, animaêÂ§êÂµes e clima visual.
+Define estética, efeitos, fundos, tipografia, animações e clima visual.
 
 ---
 
-### 12. Uso de referêÂªncias visuais reais
+### 12. Uso de referências visuais reais
 
-Citar referêÂªncias como Apple TV, macOS Sonoma ou iOS ajuda a IA a entender exatamente o estilo desejado, reduzindo aleatoriedade e aumentando a precisêÂ£o do design.
+Citar referências como Apple TV, macOS Sonoma ou iOS ajuda a IA a entender exatamente o estilo desejado, reduzindo aleatoriedade e aumentando a precisão do design.
 
 ---
 
-### 13. Exemplo prêÂ¡tico: Hero section
+### 13. Exemplo prático: Hero section
 
-Mostra como aplicar o mêÂ©todo na prêÂ¡tica, definindo:
+Mostra como aplicar o método na prática, definindo:
 
 * Texto exato do hero
 * Comportamento do CTA
-* AnimaêÂ§êÂµes
+* Animações
 * Fundo visual
-* ReferêÂªncias estêÂ©ticas
+* Referências estéticas
 
-O resultado êÂ© uma seêÂ§êÂ£o cARCKHêtogrêÂ¡fica, coerente e profissional.
+O resultado é uma seção cARCKHêtográfica, coerente e profissional.
 
 ---
 
-### 14. ConsistêÂªncia entre todas as seêÂ§êÂµes
+### 14. Consistência entre todas as seções
 
-Quando todas as seêÂ§êÂµes seguem o mesmo mêÂ©todo, o site final apresenta:
+Quando todas as seções seguem o mesmo método, o site final apresenta:
 
 * Layouts precisos
 * Linguagem visual unificada
-* ConteêÂºdo correto
-* Identidade de marca sêÂ³lida
+* Conteúdo correto
+* Identidade de marca sólida
 
 ---
 
 ### 15. Base do Vibe Coding
 
-Esse processo completo ê¢â¬â estrutura + branding + conteêÂºdo detalhado ê¢â¬â êÂ© a fundaêÂ§êÂ£o do vibe coding, que depois êÂ© executado no Firebase Studio para gerar o site automaticamente.
+Esse processo completo — estrutura + branding + conteúdo detalhado — é a fundação do vibe coding, que depois é executado no Firebase Studio para gerar o site automaticamente.
 
-* Estrutura de um site bem-sucedido criado com um êÂºnico prompt
-* Como descrever layout, espaêÂ§amento, tipografia e elementos visuais
-* Como fazer a IA gerar layouts limpos, modernos e com aparêÂªncia premium
-* Como evitar interfaces geradas por IA poluêÂ­das e inconsistentes
+* Estrutura de um site bem-sucedido criado com um único prompt
+* Como descrever layout, espaçamento, tipografia e elementos visuais
+* Como fazer a IA gerar layouts limpos, modernos e com aparência premium
+* Como evitar interfaces geradas por IA poluídas e inconsistentes
 
-## ê°Å¸âÂ¹ Etapa realizada ontem 1.1  ê¢â¬â *Fundamentos do Vibecoding & Estrutura*
+## 🔹 Etapa realizada ontem 1.1  — *Fundamentos do Vibecoding & Estrutura*
 
-Ontem o foco foi entender o conceito e a lêÂ³gica do Vibecoding, estabelecendo a base correta para trabalhar com IA na criaêÂ§êÂ£o de sites.
+Ontem o foco foi entender o conceito e a lógica do Vibecoding, estabelecendo a base correta para trabalhar com IA na criação de sites.
 
 O que foi feito:
 
-* CompreensêÂ£o do Vibecoding como uma metodologia baseada em descrever intenêÂ§êÂµes, sensaêÂ§êÂµes e estrutura, e nêÂ£o em escrever cêÂ³digo linha por linha.
-* AnêÂ¡lise da diferenêÂ§a entre construêÂ§êÂ£o manual vs. direêÂ§êÂ£o por IA.
-* DefiniêÂ§êÂ£o da estrutura universal de um site one-page, servindo como base para qualquer prompt:
+* Compreensão do Vibecoding como uma metodologia baseada em descrever intenções, sensações e estrutura, e não em escrever código linha por linha.
+* Análise da diferença entre construção manual vs. direção por IA.
+* Definição da estrutura universal de um site one-page, servindo como base para qualquer prompt:
 
   * Header
   * Hero
   * Sobre
-  * ServiêÂ§os
+  * Serviços
   * CTA
   * Footer
-* IntroduêÂ§êÂ£o êÂ  ê¢â¬ÅOne Prompt Website Formulaê¢â¬Â, entendendo que um bom site nasce de:
+* Introdução à ê¢â¬ÅOne Prompt Website Formulaê¢â¬Â, entendendo que um bom site nasce de:
 
   * Estrutura clara
   * Diretrizes de marca
-  * ConteêÂºdo bem separado
-* Entendimento de boas prêÂ¡ticas para evitar layouts poluêÂ­dos, inconsistentes ou genêÂ©ricos gerados por IA.
+  * Conteúdo bem separado
+* Entendimento de boas práticas para evitar layouts poluídos, inconsistentes ou genéricos gerados por IA.
 
-ê°Å¸ââ° Resultado da etapa de ontem:
-Uma base conceitual sêÂ³lida + estrutura padrêÂ£o clara para que a IA entenda *o que gerar* e *em que ordem*.
+👉 Resultado da etapa de ontem:
+Uma base conceitual sólida + estrutura padrão clara para que a IA entenda *o que gerar* e *em que ordem*.
 
 ---
 
-## ê°Å¸âÂ¹ Etapa realizada hoje 1.2 ê¢â¬â *Diretrizes de Marca & ConteêÂºdo do Prompt*
+## 🔹 Etapa realizada hoje 1.2 — *Diretrizes de Marca & Conteúdo do Prompt*
 
-Hoje o foco foi aprofundar o nêÂ­vel de detalhe do prompt, ensinando a IA como o site deve parecer, se comportar e se sentir.
+Hoje o foco foi aprofundar o nível de detalhe do prompt, ensinando a IA como o site deve parecer, se comportar e se sentir.
 
 O que foi feito:
 
-* Detalhamento da Etapa 2 ê¢â¬â Diretrizes da Marca, incluindo:
+* Detalhamento da Etapa 2 – Diretrizes da Marca, incluindo:
 
   * Identidade visual (tipografia, cores, formas, materiais)
-  * Motion & animaêÂ§êÂµes (fêÂ­sica de fluidos, parallax, scrolltelling)
-  * ExperiêÂªncia mobile com qualidade premium
-* Aprendizado de como traduzir estêÂ©tica e sensaêÂ§êÂ£o em linguagem clara para IA.
-* EstruturaêÂ§êÂ£o da Etapa 3 ê¢â¬â ConteêÂºdo, com:
+  * Motion & animações (física de fluidos, parallax, scrolltelling)
+  * Experiência mobile com qualidade premium
+* Aprendizado de como traduzir estética e sensação em linguagem clara para IA.
+* Estruturação da Etapa 3 – Conteúdo, com:
 
-  * SeparaêÂ§êÂ£o clara de cada seêÂ§êÂ£o do site no prompt
-  * DefiniêÂ§êÂ£o de 3 tipos de instruêÂ§êÂµes:
+  * Separação clara de cada seção do site no prompt
+  * Definição de 3 tipos de instruções:
 
-    1. O que entra (conteêÂºdo)
+    1. O que entra (conteúdo)
     2. Como se organiza (UI / layout)
     3. Como deve parecer e se mover (estilo e visual)
-* CriaêÂ§êÂ£o de um modelo final de estrutura de prompt, pronto para ser reutilizado.
-* Exemplo prêÂ¡tico de detalhamento profundo de seêÂ§êÂµes (como a **Hero Section**).
+* Criação de um modelo final de estrutura de prompt, pronto para ser reutilizado.
+* Exemplo prático de detalhamento profundo de seções (como a **Hero Section**).
 
-ê°Å¸ââ° Resultado da etapa de hoje:
-Capacidade de escrever prompts precisos, visuais e profissionais, capazes de gerar sites com identidade consistente e estêÂ©tica premium.
+👉 Resultado da etapa de hoje:
+Capacidade de escrever prompts precisos, visuais e profissionais, capazes de gerar sites com identidade consistente e estética premium.
 
 ---
 
-## ê°Å¸Â§Â  Resumo geral em uma frase
+## 🧠 Resumo geral em uma frase
 
-* Ontem: aprendemos *o que êÂ© Vibecoding e como estruturar um site corretamente*.
-* Hoje: aprendemos *como guiar a IA com precisêÂ£o estêÂ©tica, visual e de conteêÂºdo para gerar sites de alto nêÂ­vel*.
+* Ontem: aprendemos *o que é Vibecoding e como estruturar um site corretamente*.
+* Hoje: aprendemos *como guiar a IA com precisão estética, visual e de conteúdo para gerar sites de alto nível*.

@@ -1,10 +1,10 @@
-# TranscriêÂ§êÂ£o Original ê¢â¬â ConteêÂºdo Integral do Curso (Texto Original)
+# Transcrição Original — Conteúdo Integral do Curso (Texto Original)
 
-> **ObservaêÂ§êÂ£o**: Abaixo estêÂ¡ o **texto original** conforme as transcriêÂ§êÂµes fornecidas, **sem resumo, adaptaêÂ§êÂ£o ou reescrita**, apenas organizado em um êÂºnico documento Markdown.
+> **Observação**: Abaixo está o **texto original** conforme as transcrições fornecidas, **sem resumo, adaptação ou reescrita**, apenas organizado em um único documento Markdown.
 
 ---
 
-## TranscriêÂ§êÂ£o 1 ê¢â¬â IntroduêÂ§êÂ£o ao Vibe Coding
+## Transcrição 1 — Introdução ao Vibe Coding
 
 [0:00] Welcome to week one of the course, and welcome to the future of web creation.
 [0:04] Today, you're going to learn a completely new way of building websites, a
@@ -63,7 +63,7 @@
 
 ---
 
-## TranscriêÂ§êÂ£o 2 ê¢â¬â One Prompt Website Formula
+## Transcrição 2 — One Prompt Website Formula
 
 [0:00] First of all, we're going to go through the one prompt website formula, which
 [0:03] is a simple framework that allows you to generate a complete premium looking
@@ -185,7 +185,7 @@
 
 ---
 
-## TranscriêÂ§êÂ£o 3 ê¢â¬â ExecuêÂ§êÂ£o no Firebase Studio
+## Transcrição 3 — Execução no Firebase Studio
 
 [0:00] Now we've arrived at the section where we will actually run the prompt we built
 [0:04] earlier, directly inside Firebase Studio.

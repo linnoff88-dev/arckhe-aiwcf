@@ -1,157 +1,157 @@
-# MêÂ³dulo 2 ê¢â¬â Motion Design, TransiêÂ§êÂµes CARCKHêtogrêÂ¡ficas e VêÂ­deo com IA
+# Módulo 2 — Motion Design, Transições CARCKHêtográficas e Vídeo com IA
 
-## VisêÂ£o Geral do MêÂ³dulo
+## Visão Geral do Módulo
 
-O MêÂ³dulo 2 aborda a transformaêÂ§êÂ£o de um site estêÂ¡tico em um **site vivo, interativo e cARCKHêtogrêÂ¡fico**. O foco estêÂ¡ no uso estratêÂ©gico de motion design, animaêÂ§êÂµes modernas, interaêÂ§êÂµes baseadas em scroll e integraêÂ§êÂ£o de vêÂ­deos gerados por IA para criar experiêÂªncias web mais profissionais, envolventes e memorêÂ¡veis.
+O Módulo 2 aborda a transformação de um site estático em um **site vivo, interativo e cARCKHêtográfico**. O foco está no uso estratégico de motion design, animações modernas, interações baseadas em scroll e integração de vídeos gerados por IA para criar experiências web mais profissionais, envolventes e memoráveis.
 
-O princêÂ­pio central do mêÂ³dulo êÂ© que **motion nêÂ£o êÂ© decoraêÂ§êÂ£o**, mas sim uma ferramenta funcional para guiar, informar, engajar e criar conexêÂ£o emocional com o usuêÂ¡rio.
+O princípio central do módulo é que **motion não é decoração**, mas sim uma ferramenta funcional para guiar, informar, engajar e criar conexão emocional com o usuário.
 
 ---
 
-## CapêÂ­tulo 1 ê¢â¬â Fundamentos de Motion Design para Web
+## Capítulo 1 — Fundamentos de Motion Design para Web
 
-Este capêÂ­tulo estabelece a base conceitual do motion design aplicado êÂ  web.
+Este capítulo estabelece a base conceitual do motion design aplicado à web.
 
-### TrêÂªs Leis do Motion Digital
-- **Timing (DuraêÂ§êÂ£o):** define a velocidade das animaêÂ§êÂµes e influencia diretamente a percepêÂ§êÂ£o do usuêÂ¡rio.
-- **Easing (AceleraêÂ§êÂ£o):** garante movimentos naturais, suaves e fisicamente plausêÂ­veis.
-- **Hierarquia Visual:** usa o motion para guiar a atenêÂ§êÂ£o e definir a ordem de leitura do conteêÂºdo.
+### Três Leis do Motion Digital
+- **Timing (Duração):** define a velocidade das animações e influencia diretamente a percepção do usuário.
+- **Easing (Aceleração):** garante movimentos naturais, suaves e fisicamente plausíveis.
+- **Hierarquia Visual:** usa o motion para guiar a atenção e definir a ordem de leitura do conteúdo.
 
 ### Tipos de Motion
-- **Motion EstêÂ©tico:** microinteraêÂ§êÂµes sutis que melhoram usabilidade e feedback (ex: hover de botêÂµes).
-- **Motion CARCKHêtogrêÂ¡fico:** movimentos expressivos e narrativos que criam fluxo e storytelling.
+- **Motion Estético:** microinterações sutis que melhoram usabilidade e feedback (ex: hover de botões).
+- **Motion CARCKHêtográfico:** movimentos expressivos e narrativos que criam fluxo e storytelling.
 
-### PropêÂ³sitos do Motion
-- Guiar a atenêÂ§êÂ£o  
+### Propósitos do Motion
+- Guiar a atenção  
 - Fornecer feedback  
-- Encantar e criar conexêÂ£o emocional  
+- Encantar e criar conexão emocional  
 
 ---
 
-## CapêÂ­tulo 2 ê¢â¬â Motion Aplicado êÂ  Estrutura do Site
+## Capítulo 2 — Motion Aplicado à Estrutura do Site
 
-O motion passa a ser aplicado de forma progressiva nas seêÂ§êÂµes do site, criando uma experiêÂªncia fluida e controlada.
+O motion passa a ser aplicado de forma progressiva nas seções do site, criando uma experiência fluida e controlada.
 
 ### Principais Conceitos
-- ConteêÂºdo revelado conforme o scroll
-- SeêÂ§êÂµes entrando de forma suave e natural
-- Evitar que tudo apareêÂ§a ao mesmo tempo
+- Conteúdo revelado conforme o scroll
+- Seções entrando de forma suave e natural
+- Evitar que tudo apareça ao mesmo tempo
 
-### SeêÂ§êÂµes Trabalhadas
+### Seções Trabalhadas
 - Hero
 - About
-- PortfêÂ³lio / Cards
+- Portfólio / Cards
 - Call to Action (CTA)
 - Footer
 
-O objetivo êÂ© fazer o usuêÂ¡rio **sentir que controla a experiêÂªncia** ao navegar.
+O objetivo é fazer o usuário **sentir que controla a experiência** ao navegar.
 
 ---
 
-## CapêÂ­tulo 3 ê¢â¬â Foco Visual, Ritmo e Boas PrêÂ¡ticas
+## Capítulo 3 — Foco Visual, Ritmo e Boas Práticas
 
-Este capêÂ­tulo ensina a controlar a atenêÂ§êÂ£o do usuêÂ¡rio e evitar excesso de movimento.
+Este capítulo ensina a controlar a atenção do usuário e evitar excesso de movimento.
 
-### Boas PrêÂ¡ticas
+### Boas Práticas
 - Animar apenas **3 a 5 elementos** por vez
-- Elementos secundêÂ¡rios devem permanecer estêÂ¡ticos
-- MicrointeraêÂ§êÂµes rêÂ¡pidas (cliques, hovers)
-- AnimaêÂ§êÂµes grandes mais suaves e elegantes
+- Elementos secundários devem permanecer estáticos
+- Microinterações rápidas (cliques, hovers)
+- Animações grandes mais suaves e elegantes
 
 ### Erros Comuns
 - Animar tudo ao mesmo tempo
-- Usar animaêÂ§êÂµes muito lentas em tudo
-- Aplicar o mesmo timing para microinteraêÂ§êÂµes e grandes transiêÂ§êÂµes
-- Alterar layout constantemente (tamanho/posiêÂ§êÂ£o)
+- Usar animações muito lentas em tudo
+- Aplicar o mesmo timing para microinterações e grandes transições
+- Alterar layout constantemente (tamanho/posição)
 
 ---
 
-## CapêÂ­tulo 4 ê¢â¬â TransiêÂ§êÂµes CARCKHêtogrêÂ¡ficas
+## Capítulo 4 — Transições CARCKHêtográficas
 
-O site passa a ser tratado como uma **histêÂ³ria visual contêÂ­nua**, nêÂ£o como seêÂ§êÂµes isoladas.
+O site passa a ser tratado como uma **história visual contínua**, não como seções isoladas.
 
 ### Conceitos-Chave
-- RevelaêÂ§êÂ£o sequencial de elementos
-- TransiêÂ§êÂµes suaves entre seêÂ§êÂµes
-- Cada seêÂ§êÂ£o tem um ê¢â¬Åmomento cARCKHêtogrêÂ¡ficoê¢â¬Â
+- Revelação sequencial de elementos
+- Transições suaves entre seções
+- Cada seção tem um ê¢â¬Åmomento cARCKHêtográficoê¢â¬Â
 
 ### Exemplo de Fluxo
 - Hero funciona como abertura de filme
-- SeêÂ§êÂµes se dissolvem umas nas outras
+- Seções se dissolvem umas nas outras
 - Footer encerra a narrativa visual
 
-O foco êÂ© criar **ritmo, emoêÂ§êÂ£o e intenêÂ§êÂ£o** na navegaêÂ§êÂ£o.
+O foco é criar **ritmo, emoção e intenção** na navegação.
 
 ---
 
-## CapêÂ­tulo 5 ê¢â¬â Visual Focus Aplicado a Prompts de IA
+## Capítulo 5 — Visual Focus Aplicado a Prompts de IA
 
-Este capêÂ­tulo aprofunda como escrever prompts eficazes para gerar motion de qualidade com IA.
+Este capítulo aprofunda como escrever prompts eficazes para gerar motion de qualidade com IA.
 
 ### Diretrizes de Prompt
 - Limitar quantidade de elementos animados
-- Definir timings diferentes para interaêÂ§êÂµes pequenas e grandes
+- Definir timings diferentes para interações pequenas e grandes
 - Priorizar movimento e opacidade (slide, lift, fade)
-- Evitar alteraêÂ§êÂµes que quebrem o layout
-- Garantir consistêÂªncia entre desktop e mobile
+- Evitar alterações que quebrem o layout
+- Garantir consistência entre desktop e mobile
 
 ---
 
-## CapêÂ­tulo 6 ê¢â¬â IntegraêÂ§êÂ£o de VêÂ­deo com IA
+## Capítulo 6 — Integração de Vídeo com IA
 
-Apresenta o processo de criaêÂ§êÂ£o e integraêÂ§êÂ£o de vêÂ­deos gerados por IA no site.
+Apresenta o processo de criação e integração de vídeos gerados por IA no site.
 
 ### Etapas
-1. CriaêÂ§êÂ£o do vêÂ­deo via prompt (clipe curto, ~5s)
-2. ExportaêÂ§êÂ£o em MP4
-3. Hospedagem do vêÂ­deo (ex: Cloudinary)
-4. IntegraêÂ§êÂ£o via URL
+1. Criação do vídeo via prompt (clipe curto, ~5s)
+2. Exportação em MP4
+3. Hospedagem do vídeo (ex: Cloudinary)
+4. Integração via URL
 
-### Uso do VêÂ­deo
+### Uso do Vídeo
 - Background do hero
-- Scroll scrubbing (vêÂ­deo sincronizado com scroll)
+- Scroll scrubbing (vídeo sincronizado com scroll)
 - Overlay escuro para legibilidade
-- Fallback para imagem estêÂ¡tica no mobile
+- Fallback para imagem estática no mobile
 
-O vêÂ­deo deve ê¢â¬Å**respirar com o scroll**ê¢â¬Â, criando imersêÂ£o.
+O vídeo deve ê¢â¬Å**respirar com o scroll**ê¢â¬Â, criando imersão.
 
 ---
 
-## CapêÂ­tulo 7 ê¢â¬â OtimizaêÂ§êÂ£o, Performance e RevisêÂ£o Final
+## Capítulo 7 — Otimização, Performance e Revisão Final
 
 Foco em garantir fluidez, estabilidade e boa performance.
 
-### OtimizaêÂ§êÂµes
-- CompressêÂ£o adequada do vêÂ­deo
+### Otimizações
+- Compressão adequada do vídeo
 - Lazy loading eficiente
 - Mapeamento preciso do scroll
-- DefiniêÂ§êÂ£o de fallbacks para baixa performance
+- Definição de fallbacks para baixa performance
 
 ### Testes
-- VerificaêÂ§êÂ£o em desktop
-- VerificaêÂ§êÂ£o em mobile
-- Checagem de animaêÂ§êÂµes, hovers e interaêÂ§êÂµes
+- Verificação em desktop
+- Verificação em mobile
+- Checagem de animações, hovers e interações
 
 ---
 
-## Resultado Final do MêÂ³dulo
+## Resultado Final do Módulo
 
-Ao final do MêÂ³dulo 2, o site se torna:
+Ao final do Módulo 2, o site se torna:
 - Interativo
-- CARCKHêtogrêÂ¡fico
+- CARCKHêtográfico
 - Fluido
 - Responsivo
 - Profissional e polido
 
-O usuêÂ¡rio deixa de apenas rolar a pêÂ¡gina e passa a **vivenciar uma narrativa visual contêÂ­nua**. O mêÂ³dulo encerra incentivando experimentaêÂ§êÂ£o, iteraêÂ§êÂ£o e personalizaêÂ§êÂ£o dos projetos.
+O usuário deixa de apenas rolar a página e passa a **vivenciar uma narrativa visual contínua**. O módulo encerra incentivando experimentação, iteração e personalização dos projetos.
 
 ---
 
-# MêÂ³dulo 2 ê¢â¬â ConteêÂºdo Original dos VêÂ­deos (TranscriêÂ§êÂµes)
+# Módulo 2 — Conteúdo Original dos Vídeos (Transcrições)
 
 ---
 
-## IntroduêÂ§êÂ£o ao MêÂ³dulo 2 ê¢â¬â De Site EstêÂ¡tico para Site Vivo
+## Introdução ao Módulo 2 — De Site Estático para Site Vivo
 
 Now, we are in module two. So after we built the static page in the previous module, we're now going to move on to building a living website. This is the point where things start to feel more real and more interactive.
 
@@ -169,7 +169,7 @@ The key thing to remember is balance. Motion should help clarify what's happenin
 
 ---
 
-## CapêÂ­tulo 1 ê¢â¬â Motion Design para Web (Fundamentos)
+## Capítulo 1 — Motion Design para Web (Fundamentos)
 
 Now we're going to chapter one, where I'll introduce motion design for the web. At this stage, we're setting the foundation for how motion should behave and feel.
 
@@ -195,7 +195,7 @@ Motion should always have a purpose. The first purpose is to guide attention. Th
 
 ---
 
-## CapêÂ­tulo 2 ê¢â¬â AplicaêÂ§êÂ£o de Motion nas SeêÂ§êÂµes do Site
+## Capítulo 2 — Aplicação de Motion nas Seções do Site
 
 The main idea is that as users move down the page, I want each section to come alive naturally instead of appearing all at once.
 
@@ -209,7 +209,7 @@ Next is the footer section. For the footer, I want the content to rise smoothly 
 
 ---
 
-## CapêÂ­tulo 3 ê¢â¬â Visual Focus, Ritmo e Timing
+## Capítulo 3 — Visual Focus, Ritmo e Timing
 
 Now let's look at an example focused on visual focus. In a correct prompt, we should limit motion so only a small handful of elements are moving at any given moment.
 
@@ -227,7 +227,7 @@ We should focus on animating movement and opacity and avoid constantly changing 
 
 ---
 
-## CapêÂ­tulo 4 ê¢â¬â TransiêÂ§êÂµes CARCKHêtogrêÂ¡ficas
+## Capítulo 4 — Transições CARCKHêtográficas
 
 Now we've arrived at chapter four, which is cARCKHêtic transition.
 
@@ -243,7 +243,7 @@ The final goal is for the website to feel like one continuous cARCKHêtic sequ
 
 ---
 
-## CapêÂ­tulo 6 ê¢â¬â IntegraêÂ§êÂ£o de VêÂ­deo com IA
+## Capítulo 6 — Integração de Vídeo com IA
 
 Now we're moving into chapter six, which is AI video integration.
 
@@ -259,7 +259,7 @@ On mobile devices, the experience should fall back to a static image to ensure p
 
 ---
 
-## CapêÂ­tulo 7 ê¢â¬â OtimizaêÂ§êÂ£o e RevisêÂ£o Final
+## Capítulo 7 — Otimização e Revisão Final
 
 This chapter focuses on optimization for smooth playback, especially for scroll scrubbing video.
 
