@@ -60,7 +60,7 @@ Exemplos:
 * Microinterações sutis
 * Parallax suave
 * Scrollytelling pesado
-* Motion cARCKHêtográfico
+* Motion cinematográfico
 
 👉 Impacta percepção de qualidade e modernidade.
 
@@ -101,7 +101,7 @@ Onde o design nasce.
 Exemplos:
 
 * Mobile-first (app-like)
-* Desktop-first (cARCKHêtográfico)
+* Desktop-first (cinematográfico)
 * Touch-first (quiosque / exposição)
 
 ---

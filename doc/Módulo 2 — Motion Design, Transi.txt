@@ -1,8 +1,8 @@
-# Módulo 2 — Motion Design, Transições CARCKHêtográficas e Vídeo com IA
+# Módulo 2 — Motion Design, Transições CINEMAtográficas e Vídeo com IA
 
 ## Visão Geral do Módulo
 
-O Módulo 2 aborda a transformação de um site estático em um **site vivo, interativo e cARCKHêtográfico**. O foco está no uso estratégico de motion design, animações modernas, interações baseadas em scroll e integração de vídeos gerados por IA para criar experiências web mais profissionais, envolventes e memoráveis.
+O Módulo 2 aborda a transformação de um site estático em um **site vivo, interativo e cinematográfico**. O foco está no uso estratégico de motion design, animações modernas, interações baseadas em scroll e integração de vídeos gerados por IA para criar experiências web mais profissionais, envolventes e memoráveis.
 
 O princípio central do módulo é que **motion não é decoração**, mas sim uma ferramenta funcional para guiar, informar, engajar e criar conexão emocional com o usuário.
 
@@ -19,7 +19,7 @@ Este capítulo estabelece a base conceitual do motion design aplicado à web.
 
 ### Tipos de Motion
 - **Motion Estético:** microinterações sutis que melhoram usabilidade e feedback (ex: hover de botões).
-- **Motion CARCKHêtográfico:** movimentos expressivos e narrativos que criam fluxo e storytelling.
+- **Motion CINEMAtográfico:** movimentos expressivos e narrativos que criam fluxo e storytelling.
 
 ### Propósitos do Motion
 - Guiar a atenção  
@@ -66,14 +66,14 @@ Este capítulo ensina a controlar a atenção do usuário e evitar excesso de mo
 
 ---
 
-## Capítulo 4 — Transições CARCKHêtográficas
+## Capítulo 4 — Transições CINEMAtográficas
 
 O site passa a ser tratado como uma **história visual contínua**, não como seções isoladas.
 
 ### Conceitos-Chave
 - Revelação sequencial de elementos
 - Transições suaves entre seções
-- Cada seção tem um ê¢â¬Åmomento cARCKHêtográficoê¢â¬Â
+- Cada seção tem um ê¢â¬Åmomento cinematográficoê¢â¬Â
 
 ### Exemplo de Fluxo
 - Hero funciona como abertura de filme
@@ -138,7 +138,7 @@ Foco em garantir fluidez, estabilidade e boa performance.
 
 Ao final do Módulo 2, o site se torna:
 - Interativo
-- CARCKHêtográfico
+- CINEMAtográfico
 - Fluido
 - Responsivo
 - Profissional e polido
@@ -157,7 +157,7 @@ Now, we are in module two. So after we built the static page in the previous mod
 
 I'm going to walk you through the transition from a static page to something that actually feels alive, responsive, and engaging so you can clearly understand what changes and why it matters.
 
-Here, we can create a cARCKHêtic website using modern web animation together with video AI. This is where we start adding motion and visual flow to the experience.
+Here, we can create a cinematic website using modern web animation together with video AI. This is where we start adding motion and visual flow to the experience.
 
 Before we jump into the hands-on part of prompt development, I want to first give you a short introduction. In this section, I'm going to explain a bit about what motion actually is and how we should think about it in web design.
 
@@ -185,11 +185,11 @@ Instead, we want movement that feels natural, smooth, and physically believable.
 
 The last law is visual hierarchy. This is about using motion to guide the user's attention to what matters most, creating a clear and intuitive flow through the page.
 
-When it comes to motion, there are generally two types we'll be working with. The first one is aesthetic motion, and the second one is cARCKHêtic motion.
+When it comes to motion, there are generally two types we'll be working with. The first one is aesthetic motion, and the second one is cinematic motion.
 
 Aesthetic motion is usually more subtle and functional. It focuses on small animations that improve usability and clarity. A simple example would be a button hover effect.
 
-CARCKHêtic motion is more immersive and expressive. It's designed to create a sense of story and flow between different sections of the website.
+CINEMAtic motion is more immersive and expressive. It's designed to create a sense of story and flow between different sections of the website.
 
 Motion should always have a purpose. The first purpose is to guide attention. The second is to provide feedback. The third is to delight the user.
 
@@ -219,7 +219,7 @@ A wrong prompt would be asking the AI to animate every element on the page as th
 
 For rhythm and timing, quick feedback animations like button presses or hover effects should feel almost instant.
 
-At the same time, larger cARCKHêtic reveals such as entire sections entering the screen should feel smooth and graceful.
+At the same time, larger cinematic reveals such as entire sections entering the screen should feel smooth and graceful.
 
 Using the same long animation timing for tiny interactions and big transitions makes the experience feel confusing and unresponsive.
 
@@ -227,9 +227,9 @@ We should focus on animating movement and opacity and avoid constantly changing 
 
 ---
 
-## Capítulo 4 — Transições CARCKHêtográficas
+## Capítulo 4 — Transições CINEMAtográficas
 
-Now we've arrived at chapter four, which is cARCKHêtic transition.
+Now we've arrived at chapter four, which is cinematic transition.
 
 The idea is to adjust how content is revealed so it feels more dramatic and intentional when users first enter the page or move through it.
 
@@ -239,7 +239,7 @@ For the hero section, I want the reveal to feel like a movie opening. The backgr
 
 Transitions between sections should feel smooth and continuous, like sections dissolving into each other.
 
-The final goal is for the website to feel like one continuous cARCKHêtic sequence rather than separate animations stacked together.
+The final goal is for the website to feel like one continuous cinematic sequence rather than separate animations stacked together.
 
 ---
 
@@ -267,7 +267,7 @@ We compress the video, adjust lazy loading, refine scroll mapping, and define fa
 
 After refining the prompt, the interaction feels smooth and performs well on both desktop and mobile.
 
-In the final review, we confirm that scroll-based motion works correctly, cARCKHêtic effects trigger as expected, and all interactions feel natural.
+In the final review, we confirm that scroll-based motion works correctly, cinematic effects trigger as expected, and all interactions feel natural.
 
 At this point, the website feels complete, interactive, and polished.
 

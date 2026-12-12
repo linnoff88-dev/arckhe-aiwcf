@@ -10,7 +10,7 @@ AI Website Design Course
 2.1 — Introduction to Motion Design for the Web
 2.2 — Scroll-Based Motion
 2.3 — Micro-Interactions
-2.4 — CARCKHêtic Transitions
+2.4 — CINEMAtic Transitions
 2.5 — AI Video Integration (Flow / Veo / Runway)
 2.6 — Optimization for Smooth Playback
 2.7 — Final Check
@@ -64,7 +64,7 @@ https://t.me/c/3650752323/1064
 2.3/5 - Microinterações
 https://t.me/c/3650752323/1082
 
-2.4/5 - Transições CARCKHêtográficas
+2.4/5 - Transições CINEMAtográficas
 https://t.me/c/3650752323/1109
 
 2.5/5 - Integração de vídeo com IA (Flow / Veo / Runway)
@@ -84,7 +84,7 @@ https://t.me/c/3650752323/1064
 2.3/5 - Microinterações
 https://t.me/c/3650752323/1082
 
-2.4/5 - Transições CARCKHêtográficas
+2.4/5 - Transições CINEMAtográficas
 https://t.me/c/3650752323/1109
 
 2.5/5 - Integração de vídeo com IA (Flow / Veo / Runway)
@@ -138,7 +138,7 @@ Exemplos:
 * Microinterações sutis
 * Parallax suave
 * Scrollytelling pesado
-* Motion cARCKHêtográfico
+* Motion cinematográfico
 
 👉 Impacta percepção de qualidade e modernidade.
 
@@ -179,7 +179,7 @@ Onde o design nasce.
 Exemplos:
 
 * Mobile-first (app-like)
-* Desktop-first (cARCKHêtográfico)
+* Desktop-first (cinematográfico)
 * Touch-first (quiosque / exposição)
 
 ---
